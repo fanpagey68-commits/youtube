@@ -1,0 +1,251 @@
+{
+ "title": "Tilly Turtle and the Journey to the Sea",
+ "slug": "tilly-turtle-and-the-journey-to-the-sea",
+ "yt_title": "Tilly Turtle and the Journey to the Sea | Adventure Story for Kids",
+ "end_line": "Every big adventure begins with one small step.",
+ "speed": 0.92,
+ "description": "An adventure story about courage and never giving up. Tilly the turtle dreams of seeing the sea. With her friends Pip the rabbit and Olive the owl, she crosses a hill, a dark forest and a river to reach it.",
+ "tags": [
+  "adventure story for kids",
+  "story time",
+  "stories for kids",
+  "courage story",
+  "never give up",
+  "moral stories for kids",
+  "read aloud",
+  "cartoon story"
+ ],
+ "scenes": [
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "pond",
+     "trees",
+     "clouds",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "turtle",
+      0.5,
+      "happy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "Tilly the turtle lived in a quiet pond at the bottom of a green valley.",
+    "Every day, she watched the birds fly over the hills, and she heard them singing about a faraway place called the sea.",
+    "\"The sea is bigger than a thousand ponds,\" sang the birds. \"It is blue, and wide, and full of waves.\"",
+    "Tilly wanted to see it more than anything. But she was a turtle, and turtles are not fast.",
+    "\"It is too far,\" said the other animals. \"You will never get there.\"",
+    "\"Maybe,\" said Tilly. \"But I will not know unless I try.\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "trees",
+     "clouds",
+     "flowers",
+     "path"
+    ],
+    "chars": [
+     [
+      "turtle",
+      0.35,
+      "happy",
+      1.0
+     ],
+     [
+      "bunny",
+      0.68,
+      "happy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "So early the next morning, Tilly packed a tiny bag with three lettuce leaves and a berry, and set off.",
+    "Step by step, she crossed the meadow. Soon, Pip the rabbit came hopping up beside her.",
+    "\"Where are you going?\" asked Pip.",
+    "\"To the sea!\" said Tilly.",
+    "\"Then I am coming too,\" Pip grinned. \"I have always wanted an adventure.\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "pines",
+     "clouds",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "turtle",
+      0.3,
+      "sad",
+      1.0
+     ],
+     [
+      "bunny",
+      0.7,
+      "happy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "Soon they came to the Big Grey Hill. It was steep, and rocky, and as tall as a giant.",
+    "Pip could hop up easily, but Tilly could only go one tiny step at a time.",
+    "Pip waited at the top. \"Come on, Tilly! You can do it!\" he cheered.",
+    "Tilly took a step. Then another. And another. It took her all afternoon, but at last, she reached the top."
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "pines",
+     "fireflies"
+    ],
+    "chars": [
+     [
+      "turtle",
+      0.28,
+      "surprised",
+      0.95
+     ],
+     [
+      "bunny",
+      0.5,
+      "sad",
+      0.95
+     ],
+     [
+      "owl",
+      0.76,
+      "happy",
+      0.95
+     ]
+    ]
+   },
+   "text": [
+    "That night, they came to the Whispering Woods. It was dark, and the trees creaked and sighed.",
+    "Pip's ears trembled. \"I am a little bit scared,\" he whispered.",
+    "\"Me too,\" said Tilly. \"But being brave does not mean you are never scared. It means you keep going, even when you are.\"",
+    "Just then, two bright eyes blinked from a branch. It was Olive the owl. \"I will light the way,\" she said, and she flew ahead of them all night long."
+   ]
+  },
+  {
+   "art": {
+    "sky": "dawn",
+    "set": [
+     "pond",
+     "trees",
+     "clouds",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "bunny",
+      0.25,
+      "sad",
+      0.95
+     ],
+     [
+      "turtle",
+      0.55,
+      "happy",
+      1.0
+     ],
+     [
+      "owl",
+      0.82,
+      "happy",
+      0.8
+     ]
+    ]
+   },
+   "text": [
+    "In the morning, they reached a wide, wide river.",
+    "Pip stopped. \"I cannot swim,\" he said sadly. \"Our adventure is over.\"",
+    "But Tilly smiled. \"Climb onto my shell,\" she said. \"Turtles are very good at water.\"",
+    "So Pip climbed on, and Tilly paddled across the river, slow and steady, with Olive flying above them. Splish, splash, splish."
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "sea",
+     "clouds"
+    ],
+    "chars": [
+     [
+      "turtle",
+      0.3,
+      "surprised",
+      1.0
+     ],
+     [
+      "bunny",
+      0.55,
+      "surprised",
+      0.95
+     ],
+     [
+      "owl",
+      0.78,
+      "surprised",
+      0.85
+     ]
+    ]
+   },
+   "text": [
+    "On the other side of the river, the land grew flat and sandy. They could smell something salty in the air.",
+    "They climbed one last little dune, and there it was.",
+    "The sea! It sparkled in the sunshine, blue and wide and endless, with white waves rolling onto the shore.",
+    "Tilly's eyes filled with happy tears. \"It is even more beautiful than the birds said,\" she whispered."
+   ]
+  },
+  {
+   "art": {
+    "sky": "dusk",
+    "set": [
+     "sea",
+     "clouds"
+    ],
+    "chars": [
+     [
+      "bunny",
+      0.25,
+      "happy",
+      0.95
+     ],
+     [
+      "turtle",
+      0.52,
+      "happy",
+      1.0
+     ],
+     [
+      "owl",
+      0.8,
+      "happy",
+      0.85
+     ]
+    ]
+   },
+   "text": [
+    "They played in the waves all afternoon. Pip splashed, Olive soared, and Tilly floated, as happy as she had ever been.",
+    "\"You did it, Tilly,\" said Pip. \"You came so far, even though you are slow.\"",
+    "Tilly smiled. \"I learned something on the way,\" she said. \"It does not matter how fast you go. It only matters that you keep going.\"",
+    "And as the sun sank into the sea, the three friends watched the sky turn pink and gold, knowing that every big adventure begins with one small step."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "title": "Freddy Fox Says Sorry",
+ "slug": "freddy-fox-says-sorry",
+ "yt_title": "Freddy Fox Says Sorry | Kind Story for Kids",
+ "end_line": "Saying sorry makes friendships stronger.",
+ "speed": 0.9,
+ "description": "A gentle story about kindness. Freddy the fox runs too fast and bumps into his friend Mina. With help from Olive the owl, he learns how to say sorry and make things right.",
+ "tags": [
+  "story for kids",
+  "kindness story",
+  "saying sorry",
+  "moral stories for kids",
+  "stories for kids",
+  "read aloud",
+  "cartoon story",
+  "story time"
+ ],
+ "scenes": [
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "trees",
+     "clouds",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "fox",
+      0.45,
+      "happy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "Freddy the fox was the fastest runner in the whole forest.",
+    "Zoom! Zoom! He zipped past the trees, past the pond, and past the flowers.",
+    "Freddy loved to run. But sometimes he ran so fast that he forgot to look where he was going."
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "trees",
+     "flowers",
+     "clouds"
+    ],
+    "chars": [
+     [
+      "mouse",
+      0.3,
+      "happy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "One sunny morning, Mina the mouse was carrying a basket of juicy red berries.",
+    "She had picked every one by herself, to share with her friends at the picnic.",
+    "But far away, a little cloud of dust was coming closer, and closer, and closer."
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "trees",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "mouse",
+      0.32,
+      "sad",
+      1.0
+     ],
+     [
+      "fox",
+      0.7,
+      "surprised",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "Zoom! Along came Freddy, running faster than ever. Oh no! He bumped right into Mina.",
+    "All the berries tumbled to the ground. Plop, plop, plop!",
+    "Mina's eyes filled with tears. \"My berries,\" she whispered.",
+    "Freddy felt a funny, heavy feeling in his tummy."
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "trees",
+     "clouds",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "fox",
+      0.3,
+      "sad",
+      1.0
+     ],
+     [
+      "owl",
+      0.7,
+      "happy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "Freddy wanted to run away, but his feet would not move.",
+    "Olive the owl was watching from her branch. \"Freddy,\" she said softly, \"when we make a mistake, there are three kind things we can do.\"",
+    "\"First, we say sorry. Second, we help to fix it. And third, we try to do better next time.\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "trees",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "fox",
+      0.35,
+      "sad",
+      1.0
+     ],
+     [
+      "mouse",
+      0.68,
+      "happy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "Freddy took a deep breath. \"Mina, I am very sorry,\" he said. \"I was running too fast, and I should have looked.\"",
+    "Mina wiped her eyes. \"Thank you for saying sorry, Freddy,\" she said.",
+    "Then Freddy helped Mina pick up every single berry, one by one.",
+    "And this time, he walked very carefully."
+   ]
+  },
+  {
+   "art": {
+    "sky": "dusk",
+    "set": [
+     "trees",
+     "flowers",
+     "clouds"
+    ],
+    "chars": [
+     [
+      "fox",
+      0.25,
+      "happy",
+      1.0
+     ],
+     [
+      "mouse",
+      0.5,
+      "happy",
+      1.0
+     ],
+     [
+      "owl",
+      0.75,
+      "happy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "That afternoon, all the friends shared the berries at the picnic.",
+    "They were sweet, and juicy, and just a little bit squashed.",
+    "\"Next time,\" smiled Freddy, \"I will run fast, but I will look first.\"",
+    "And from that day on, Freddy was not only the fastest fox in the forest. He was also one of the kindest."
+   ]
+  }
+ ]
+}

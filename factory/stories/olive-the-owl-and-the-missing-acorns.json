@@ -1,0 +1,214 @@
+{
+ "title": "Olive the Owl and the Missing Acorns",
+ "slug": "olive-the-owl-and-the-missing-acorns",
+ "yt_title": "Olive the Owl and the Missing Acorns | Mystery Story for Kids",
+ "end_line": "Look for clues before you blame a friend.",
+ "speed": 0.92,
+ "description": "A friendly mystery for kids. Mina the mouse's acorns have vanished! Olive the owl, the forest's best detective, follows the clues and learns why we should never blame someone without proof.",
+ "tags": [
+  "mystery story for kids",
+  "detective story",
+  "stories for kids",
+  "story time",
+  "moral stories for kids",
+  "autumn story",
+  "read aloud",
+  "cartoon story"
+ ],
+ "scenes": [
+  {
+   "art": {
+    "sky": "dusk",
+    "set": [
+     "autumn",
+     "trees",
+     "leaves",
+     "acorns"
+    ],
+    "chars": [
+     [
+      "owl",
+      0.5,
+      "happy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "It was autumn in Oakwood Valley, and the leaves were turning gold and red.",
+    "Olive the owl was the best detective in the forest. She had sharp eyes, a great memory, and a very big notebook.",
+    "One morning, Mina the mouse came running to her tree, completely out of breath.",
+    "\"Olive, help!\" she cried. \"All my acorns have disappeared! I collected fifty of them for winter, and now they are gone!\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "dusk",
+    "set": [
+     "autumn",
+     "trees",
+     "leaves"
+    ],
+    "chars": [
+     [
+      "mouse",
+      0.3,
+      "sad",
+      1.0
+     ],
+     [
+      "owl",
+      0.7,
+      "happy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "Olive opened her notebook. \"Do not worry, Mina,\" she said. \"Let us look for clues.\"",
+    "They went to the little hole where Mina kept her acorns. It was completely empty.",
+    "But Olive noticed something. \"Look,\" she said. \"Tiny footprints, leading away across the leaves.\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "dusk",
+    "set": [
+     "autumn",
+     "trees",
+     "leaves",
+     "path"
+    ],
+    "chars": [
+     [
+      "owl",
+      0.3,
+      "happy",
+      0.95
+     ],
+     [
+      "mouse",
+      0.55,
+      "surprised",
+      0.95
+     ]
+    ]
+   },
+   "text": [
+    "They followed the footprints through the golden leaves, over a log, and around a big bush.",
+    "Suddenly, the footprints stopped, right in front of the den of Freddy the fox.",
+    "\"Aha!\" whispered Mina. \"Freddy must have taken them!\"",
+    "But Olive shook her head. \"We should never blame someone without proof,\" she said. \"Let us ask him.\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "dusk",
+    "set": [
+     "autumn",
+     "trees",
+     "leaves"
+    ],
+    "chars": [
+     [
+      "fox",
+      0.3,
+      "surprised",
+      1.0
+     ],
+     [
+      "owl",
+      0.55,
+      "happy",
+      0.95
+     ],
+     [
+      "mouse",
+      0.8,
+      "sad",
+      0.95
+     ]
+    ]
+   },
+   "text": [
+    "Freddy was very surprised to see them. \"Acorns? I did not take any acorns,\" he said. \"Look at my paws. They are big, and these footprints are tiny.\"",
+    "Olive looked closely. \"You are right, Freddy,\" she said. \"And there is something else. Beside every footprint, there is a thin little line, as if something was being dragged along.\"",
+    "She tapped her beak. \"A line like a tail.\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "dusk",
+    "set": [
+     "autumn",
+     "trees",
+     "leaves",
+     "acorns"
+    ],
+    "chars": [
+     [
+      "mouse",
+      0.3,
+      "surprised",
+      1.0
+     ],
+     [
+      "owl",
+      0.55,
+      "happy",
+      0.95
+     ],
+     [
+      "fox",
+      0.8,
+      "happy",
+      0.95
+     ]
+    ]
+   },
+   "text": [
+    "Everyone looked at Mina's long, thin tail.",
+    "\"Mina,\" asked Olive, \"did you do anything unusual last night?\"",
+    "Mina thought and thought. \"Well,\" she said slowly, \"there was a big storm. I was so sleepy, but I remember carrying something heavy to the old hollow log, to keep it dry.\"",
+    "They hurried to the hollow log, and there, safe and dry in a big shiny pile, were all fifty acorns!"
+   ]
+  },
+  {
+   "art": {
+    "sky": "dusk",
+    "set": [
+     "autumn",
+     "trees",
+     "leaves",
+     "acorns"
+    ],
+    "chars": [
+     [
+      "mouse",
+      0.25,
+      "happy",
+      1.0
+     ],
+     [
+      "fox",
+      0.5,
+      "happy",
+      1.0
+     ],
+     [
+      "owl",
+      0.78,
+      "happy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "Mina covered her face with her paws. \"Oh dear,\" she said. \"I moved them myself, and then I forgot. And I thought it was Freddy! I am so sorry, Freddy.\"",
+    "Freddy laughed. \"That is all right, Mina. Mysteries can be tricky.\"",
+    "That evening, the friends shared roasted acorns by the old oak tree.",
+    "And Olive wrote three words in her big notebook. \"Case closed. Solved by following the clues.\""
+   ]
+  }
+ ]
+}

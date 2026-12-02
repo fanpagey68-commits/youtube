@@ -1,0 +1,184 @@
+{
+ "title": "Benny Bear and the Rainy Day",
+ "slug": "benny-bear-and-the-rainy-day",
+ "yt_title": "Benny Bear and the Rainy Day | Story Time for Kids",
+ "end_line": "Rainy days can be the splashiest days of all.",
+ "speed": 0.9,
+ "description": "A cheerful story for little ones. Benny the bear does not like rainy days, until his friend Mina the mouse shows him how much fun puddles can be.",
+ "tags": [
+  "story time for kids",
+  "stories for kids",
+  "rainy day story",
+  "kids stories",
+  "toddler stories",
+  "read aloud",
+  "cartoon story",
+  "bedtime story"
+ ],
+ "scenes": [
+  {
+   "art": {
+    "sky": "rainy",
+    "set": [
+     "trees",
+     "puddles",
+     "rain"
+    ],
+    "chars": [
+     [
+      "bear",
+      0.5,
+      "sad",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "Benny the bear woke up one morning and heard a sound at his window. Tap, tap, tap.",
+    "It was raining! Drip, drop, drip, drop.",
+    "Benny did not like rain. \"Oh no,\" he sighed. \"Now I cannot play outside.\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "rainy",
+    "set": [
+     "house",
+     "puddles",
+     "rain",
+     "trees"
+    ],
+    "chars": [
+     [
+      "bear",
+      0.3,
+      "sad",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "Benny sat by the window with his chin in his paws.",
+    "The grey clouds were big, and the garden was all wet.",
+    "Just then, a tiny voice called out, \"Benny! Benny! Come out and play!\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "rainy",
+    "set": [
+     "trees",
+     "puddles",
+     "rain",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "bear",
+      0.35,
+      "surprised",
+      1.0
+     ],
+     [
+      "mouse",
+      0.68,
+      "happy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "It was his friend Mina the mouse, wearing a bright yellow raincoat.",
+    "\"But it is raining,\" said Benny.",
+    "\"I know!\" Mina giggled. \"That is the best part! Rain makes puddles, and puddles are for jumping!\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "rainy",
+    "set": [
+     "puddles",
+     "rain",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "bear",
+      0.35,
+      "happy",
+      1.0
+     ],
+     [
+      "mouse",
+      0.68,
+      "happy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "Benny put on his big red boots and stepped outside.",
+    "Splash! His first puddle was small, and his splash was small too.",
+    "\"Try a bigger jump,\" said Mina. So Benny bent his knees, took a big breath, and... SPLASH!",
+    "The water flew up like a fountain, and both friends burst out laughing."
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "rainbow",
+     "clouds",
+     "puddles",
+     "flowers",
+     "trees"
+    ],
+    "chars": [
+     [
+      "bear",
+      0.35,
+      "surprised",
+      1.0
+     ],
+     [
+      "mouse",
+      0.68,
+      "happy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "They splashed and jumped and twirled all morning.",
+    "Soon the rain grew softer, and softer, and then it stopped.",
+    "And high above the hills, a beautiful rainbow stretched across the sky.",
+    "\"Look, Mina!\" gasped Benny. \"It has red and orange and yellow and green and blue and purple!\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "house",
+     "rain",
+     "fence"
+    ],
+    "chars": [
+     [
+      "bear",
+      0.35,
+      "sleepy",
+      1.0
+     ]
+    ],
+    "stars": false
+   },
+   "text": [
+    "\"Rain made that,\" said Mina. \"Rain and sunshine, together.\"",
+    "Benny smiled a great big smile. \"I think I like rainy days after all,\" he said.",
+    "That night, Benny snuggled into bed and listened to the rain. Tap, tap, tap. It hummed him gently to sleep.",
+    "Goodnight, Benny. Goodnight, rain."
+   ]
+  }
+ ]
+}

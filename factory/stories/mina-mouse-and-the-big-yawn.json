@@ -1,0 +1,181 @@
+{
+ "title": "Mina Mouse and the Big Yawn",
+ "slug": "mina-mouse-and-the-big-yawn",
+ "yt_title": "Mina Mouse and the Big Yawn | Sleepy Bedtime Story",
+ "end_line": "Goodnight, little one. Sweet dreams.",
+ "speed": 0.86,
+ "description": "A very sleepy bedtime story. Mina the mouse is not tired at all, until she meets her friends and catches the biggest yawn of the night.",
+ "tags": [
+  "bedtime story",
+  "sleepy story",
+  "stories for kids to fall asleep",
+  "toddler bedtime",
+  "story time for kids",
+  "read aloud",
+  "lullaby story",
+  "goodnight story"
+ ],
+ "scenes": [
+  {
+   "art": {
+    "sky": "dusk",
+    "set": [
+     "house",
+     "flowers",
+     "clouds",
+     "fence"
+    ],
+    "chars": [
+     [
+      "mouse",
+      0.4,
+      "happy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "It was nearly bedtime in the little valley, but Mina the mouse was not sleepy at all.",
+    "\"I am going to stay awake all night,\" she said. \"I want to see what the night is like.\"",
+    "So Mina tiptoed outside, with her eyes wide open."
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "pines",
+     "flowers",
+     "fireflies"
+    ],
+    "chars": [
+     [
+      "mouse",
+      0.3,
+      "happy",
+      1.0
+     ],
+     [
+      "owl",
+      0.7,
+      "sleepy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "First, she met Olive the owl, sitting on a branch.",
+    "\"Hello, Mina,\" said Olive. \"Whooo... aaaaah.\" She opened her beak in a great big yawn.",
+    "Mina blinked. \"What was that?\" she asked.",
+    "\"A yawn,\" said Olive. \"It is how the night says hello.\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "pond",
+     "flowers",
+     "fireflies"
+    ],
+    "chars": [
+     [
+      "mouse",
+      0.3,
+      "happy",
+      1.0
+     ],
+     [
+      "bear",
+      0.7,
+      "sleepy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "Mina walked on, and soon she met Benny the bear, sitting by the pond.",
+    "\"Hello, Mina,\" said Benny. \"Haaaah... oooooh.\" He stretched his arms out wide, and gave an enormous yawn.",
+    "Mina felt something tickle the back of her nose.",
+    "\"Oh,\" she said. \"I think I might be getting one too.\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "pines",
+     "fireflies",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "mouse",
+      0.3,
+      "surprised",
+      1.0
+     ],
+     [
+      "fox",
+      0.7,
+      "sleepy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "Next, Mina met Freddy the fox, curled up under a tree.",
+    "\"Goodnight, Mina,\" said Freddy softly. \"Ahhhh... hummm.\" And he yawned the biggest yawn of all.",
+    "And then, Mina could not help it. Her mouth opened wide, her eyes squeezed shut, and out came a great, big, wonderful yawn. \"Aaaaah... hooo!\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "pines",
+     "flowers",
+     "fireflies"
+    ],
+    "chars": [
+     [
+      "mouse",
+      0.5,
+      "sleepy",
+      1.1
+     ]
+    ]
+   },
+   "text": [
+    "\"Oh my,\" said Mina. \"My eyes feel heavy. My feet feel slow. And my bed sounds so soft.\"",
+    "The stars twinkled above her, and the moon smiled down.",
+    "\"Time to go home,\" Mina whispered."
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "house",
+     "flowers",
+     "fireflies",
+     "fence"
+    ],
+    "chars": [
+     [
+      "mouse",
+      0.4,
+      "sleepy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "She tiptoed all the way back, one little step at a time.",
+    "She climbed into her cozy bed, pulled the blanket up to her chin, and closed her eyes.",
+    "\"Goodnight, Olive. Goodnight, Benny. Goodnight, Freddy,\" she murmured.",
+    "And with one last tiny yawn, Mina the mouse drifted off to sleep."
+   ]
+  }
+ ]
+}
