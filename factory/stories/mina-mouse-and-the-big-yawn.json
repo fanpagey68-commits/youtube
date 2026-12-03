@@ -177,5 +177,118 @@
     "And with one last tiny yawn, Mina the mouse drifted off to sleep."
    ]
   }
- ]
+ ],
+ "short": {
+  "title": "Mina Mouse and the Big Yawn",
+  "yt_title": "Mina Mouse and the Big Yawn | Sleepy Bedtime Story #Shorts",
+  "end_line": "Goodnight, little one.",
+  "card_sub": "A bedtime story",
+  "end_title": "The End",
+  "description": "A very short, very sleepy bedtime story: Mina the mouse is not tired at all, until she catches the biggest yawn of the night. #Shorts #bedtimestory #kidsstories\n\nAn original story with illustrations and soft music. Narrated with a computer-generated voice.",
+  "tags": [
+   "shorts",
+   "bedtime story",
+   "sleepy story",
+   "kids story",
+   "story time",
+   "stories for kids",
+   "goodnight story"
+  ],
+  "texts": [
+   [
+    "It was bedtime, but Mina the mouse was not sleepy at all.",
+    "\"I will stay awake all night,\" she said, and tiptoed outside."
+   ],
+   [
+    "First, she met Olive the owl. \"Whooo... aaaah,\" said Olive, with a great big yawn.",
+    "\"What was that?\" asked Mina. \"A yawn,\" said Olive. \"It is how the night says hello.\""
+   ],
+   [
+    "Then Benny the bear stretched his arms wide, and gave an enormous yawn.",
+    "Mina felt something tickle her nose. \"Oh,\" she said. \"I think I am getting one too.\""
+   ],
+   [
+    "And out came the biggest, most wonderful yawn! \"Aaaah... hooo!\"",
+    "Mina's eyes felt heavy, her bed sounded soft, and she drifted off to sleep. Goodnight."
+   ]
+  ],
+  "art": [
+   {
+    "sky": "night",
+    "set": [
+     "pines",
+     "flowers",
+     "fireflies"
+    ],
+    "chars": [
+     [
+      "mouse",
+      0.5,
+      "happy",
+      1.1
+     ]
+    ]
+   },
+   {
+    "sky": "night",
+    "set": [
+     "pines",
+     "flowers",
+     "fireflies"
+    ],
+    "chars": [
+     [
+      "mouse",
+      0.435,
+      "happy",
+      0.8
+     ],
+     [
+      "owl",
+      0.565,
+      "sleepy",
+      0.8
+     ]
+    ]
+   },
+   {
+    "sky": "night",
+    "set": [
+     "pond",
+     "flowers",
+     "fireflies"
+    ],
+    "chars": [
+     [
+      "mouse",
+      0.435,
+      "surprised",
+      0.8
+     ],
+     [
+      "bear",
+      0.565,
+      "sleepy",
+      0.8
+     ]
+    ]
+   },
+   {
+    "sky": "night",
+    "set": [
+     "pines",
+     "flowers",
+     "fireflies"
+    ],
+    "chars": [
+     [
+      "mouse",
+      0.5,
+      "sleepy",
+      1.1
+     ]
+    ]
+   }
+  ]
+ }
 }

@@ -1,0 +1,128 @@
+{
+ "title": "Freddy Fox Says Sorry",
+ "slug": "freddy-fox-says-sorry-short",
+ "yt_title": "Freddy Fox Says Sorry | Kind Story for Kids #Shorts",
+ "lang": "en",
+ "format": "short",
+ "voice": "af_heart",
+ "speed": 0.95,
+ "end_line": "Saying sorry makes friendships stronger.",
+ "card_sub": "A kids' story",
+ "end_title": "The End",
+ "description": "A quick, kind story for little ones: Freddy the fox runs too fast, and learns how to say sorry. #Shorts #kidsstories #storytime\n\nAn original story with illustrations and soft music. Narrated with a computer-generated voice.",
+ "tags": [
+  "shorts",
+  "kids story",
+  "kindness story",
+  "saying sorry",
+  "story time",
+  "stories for kids",
+  "cartoon story"
+ ],
+ "scenes": [
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "trees",
+     "clouds",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "fox",
+      0.5,
+      "happy",
+      1.1
+     ]
+    ]
+   },
+   "text": [
+    "Freddy the fox was the fastest runner in the forest.",
+    "But sometimes he ran so fast that he forgot to look where he was going."
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "trees",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "fox",
+      0.435,
+      "surprised",
+      0.8
+     ],
+     [
+      "mouse",
+      0.565,
+      "sad",
+      0.8
+     ]
+    ]
+   },
+   "text": [
+    "Zoom! Freddy bumped right into Mina the mouse, and all her berries tumbled to the ground.",
+    "Mina's eyes filled with tears. Freddy felt a heavy feeling in his tummy."
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "trees",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "fox",
+      0.435,
+      "sad",
+      0.8
+     ],
+     [
+      "mouse",
+      0.565,
+      "happy",
+      0.8
+     ]
+    ]
+   },
+   "text": [
+    "Freddy took a deep breath. \"Mina, I am very sorry,\" he said. \"I should have looked.\"",
+    "Then he helped her pick up every single berry."
+   ]
+  },
+  {
+   "art": {
+    "sky": "dusk",
+    "set": [
+     "trees",
+     "flowers",
+     "clouds"
+    ],
+    "chars": [
+     [
+      "fox",
+      0.435,
+      "happy",
+      0.8
+     ],
+     [
+      "mouse",
+      0.565,
+      "happy",
+      0.8
+     ]
+    ]
+   },
+   "text": [
+    "They shared the berries at the picnic, a little bit squashed, but still sweet.",
+    "\"Next time,\" smiled Freddy, \"I will run fast, but I will look first.\""
+   ]
+  }
+ ]
+}

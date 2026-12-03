@@ -180,5 +180,125 @@
     "Goodnight, Benny. Goodnight, rain."
    ]
   }
- ]
+ ],
+ "short": {
+  "title": "Benny Bear and the Rainy Day",
+  "yt_title": "Benny Bear and the Rainy Day | Kids Story #Shorts",
+  "end_line": "Rainy days can be the splashiest days!",
+  "card_sub": "A kids' story",
+  "end_title": "The End",
+  "description": "A quick, cheerful story for little ones: Benny the bear learns that puddles are for jumping! #Shorts #kidsstories #storytime\n\nAn original story with illustrations and soft music. Narrated with a computer-generated voice.",
+  "tags": [
+   "shorts",
+   "kids story",
+   "story time",
+   "stories for kids",
+   "rainy day",
+   "cartoon story",
+   "toddler stories"
+  ],
+  "texts": [
+   [
+    "Benny the bear did not like rainy days.",
+    "Drip, drop, drip, drop. \"Oh no,\" he sighed. \"I cannot play outside.\""
+   ],
+   [
+    "Then his friend Mina the mouse came by, wearing a yellow raincoat.",
+    "\"Rain makes puddles,\" she giggled, \"and puddles are for jumping!\""
+   ],
+   [
+    "Benny put on his big red boots, took a deep breath, and... SPLASH!",
+    "The water flew up like a fountain, and both friends burst out laughing."
+   ],
+   [
+    "Soon the rain stopped, and a rainbow stretched across the sky.",
+    "\"I think I like rainy days after all,\" smiled Benny."
+   ]
+  ],
+  "art": [
+   {
+    "sky": "rainy",
+    "set": [
+     "trees",
+     "puddles",
+     "rain"
+    ],
+    "chars": [
+     [
+      "bear",
+      0.5,
+      "sad",
+      1.1
+     ]
+    ]
+   },
+   {
+    "sky": "rainy",
+    "set": [
+     "trees",
+     "puddles",
+     "rain"
+    ],
+    "chars": [
+     [
+      "bear",
+      0.435,
+      "surprised",
+      0.8
+     ],
+     [
+      "mouse",
+      0.565,
+      "happy",
+      0.8
+     ]
+    ]
+   },
+   {
+    "sky": "rainy",
+    "set": [
+     "puddles",
+     "rain",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "bear",
+      0.435,
+      "happy",
+      0.8
+     ],
+     [
+      "mouse",
+      0.565,
+      "happy",
+      0.8
+     ]
+    ]
+   },
+   {
+    "sky": "day",
+    "set": [
+     "rainbow",
+     "clouds",
+     "puddles",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "bear",
+      0.435,
+      "happy",
+      0.8
+     ],
+     [
+      "mouse",
+      0.565,
+      "happy",
+      0.8
+     ]
+    ]
+   }
+  ]
+ }
 }

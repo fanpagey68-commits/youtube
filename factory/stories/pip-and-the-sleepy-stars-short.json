@@ -1,0 +1,125 @@
+{
+ "title": "Pip and the Sleepy Stars",
+ "slug": "pip-and-the-sleepy-stars-short",
+ "yt_title": "Pip and the Sleepy Stars | Bedtime Story for Kids #Shorts",
+ "lang": "en",
+ "format": "short",
+ "voice": "af_heart",
+ "speed": 0.95,
+ "end_line": "Goodnight, little one.",
+ "card_sub": "A bedtime story",
+ "end_title": "The End",
+ "description": "A very short bedtime story: the stars have fallen asleep, and Pip the rabbit knows just how to wake them. #Shorts #bedtimestory #kidsstories\n\nAn original story with illustrations and soft music. Narrated with a computer-generated voice.",
+ "tags": [
+  "shorts",
+  "bedtime story",
+  "sleepy story",
+  "kids story",
+  "story time",
+  "stories for kids",
+  "goodnight story"
+ ],
+ "scenes": [
+  {
+   "art": {
+    "sky": "dusk",
+    "set": [
+     "clouds",
+     "flowers",
+     "trees"
+    ],
+    "chars": [
+     [
+      "bunny",
+      0.5,
+      "happy",
+      1.1
+     ]
+    ]
+   },
+   "text": [
+    "Pip the rabbit loved to watch the sky each evening.",
+    "But tonight the stars were not shining. \"Oh dear,\" said Pip. \"The stars have fallen asleep!\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "stars": false,
+    "set": [
+     "clouds",
+     "pines",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "bunny",
+      0.435,
+      "sad",
+      0.8
+     ],
+     [
+      "owl",
+      0.565,
+      "happy",
+      0.8
+     ]
+    ]
+   },
+   "text": [
+    "Olive the owl hooted softly. \"Stars love to hear kind words,\" she said.",
+    "\"Let us thank them together.\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "pines",
+     "fireflies",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "bunny",
+      0.435,
+      "surprised",
+      0.8
+     ],
+     [
+      "owl",
+      0.565,
+      "surprised",
+      0.8
+     ]
+    ]
+   },
+   "text": [
+    "\"Dear stars, thank you for shining every night,\" whispered Pip.",
+    "One by one, tiny lights began to twinkle, then a hundred, then a thousand!"
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "house",
+     "flowers",
+     "fireflies"
+    ],
+    "chars": [
+     [
+      "bunny",
+      0.5,
+      "sleepy",
+      1.1
+     ]
+    ]
+   },
+   "text": [
+    "Pip hopped home with a happy heart, and snuggled into bed.",
+    "\"Goodnight, stars,\" Pip whispered, and fell fast asleep."
+   ]
+  }
+ ]
+}

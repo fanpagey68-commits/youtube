@@ -1,7 +1,11 @@
-# date | slug | title | youtube video id   (one line per uploaded story; add new lines at the bottom)
-2026-12-02 | pip-and-the-sleepy-stars | Pip and the Sleepy Stars | HF4PxmGBWdY
-2026-12-03 | benny-bear-and-the-rainy-day | Benny Bear and the Rainy Day | uzGsFurszC0
-2026-12-03 | freddy-fox-says-sorry | Freddy Fox Says Sorry | xmzJ-6YVxqc
-2026-12-03 | mina-mouse-and-the-big-yawn | Mina Mouse and the Big Yawn | GeZQP0pOcHE
-2026-12-03 | olive-the-owl-and-the-missing-acorns | Olive the Owl and the Missing Acorns | ynhIr9lsrhk
-2026-12-03 | tilly-turtle-and-the-journey-to-the-sea | Tilly Turtle and the Journey to the Sea | VqJnnmtrwe0
+# date | story slug | lang (en/hi/mr) | format (long/short) | youtube video id      (one line per uploaded video; add new lines at the bottom)
+2026-12-02 | pip-and-the-sleepy-stars | en | long | HF4PxmGBWdY
+2026-12-03 | benny-bear-and-the-rainy-day | en | long | uzGsFurszC0
+2026-12-03 | freddy-fox-says-sorry | en | long | xmzJ-6YVxqc
+2026-12-03 | mina-mouse-and-the-big-yawn | en | long | GeZQP0pOcHE
+2026-12-03 | olive-the-owl-and-the-missing-acorns | en | long | ynhIr9lsrhk
+2026-12-03 | tilly-turtle-and-the-journey-to-the-sea | en | long | VqJnnmtrwe0
+2026-12-03 | benny-bear-and-the-rainy-day | hi | long | Q82j0erSHy0
+2026-12-03 | benny-bear-and-the-rainy-day | mr | short | o6ErkXIelE0
+2026-12-03 | benny-bear-and-the-rainy-day | mr | long | 4yoOwLoRU7A
+2026-12-03 | benny-bear-and-the-rainy-day | en | short | I0pUsSZhCWs

@@ -11,6 +11,10 @@ VOICES = "/home/claude/models/kokoro/voices-v1.0.bin"
 SR = 24000
 FPS = 30
 OW, OH = 1280, 720
+SHORT = False
+CAP_FONT, CAP_MAXW, CAP_Y, CARD_Y, TITLE_FONT, LH = 40, 1020, 30, 190, 76, 56
+LANG_CODE = {"en": "en-us", "hi": "hi", "mr": "mr"}
+DEFAULT_VOICE = {"en": "af_heart", "hi": "hf_alpha", "mr": "hf_alpha"}
 FONT_B = "/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf"
 FONT_M = "/usr/share/fonts/truetype/google-fonts/Poppins-Medium.ttf"
 
@@ -25,17 +29,17 @@ def run(cmd):
 _kokoro = None
 
 
-def narrate(text, voice, speed, cache_dir):
+def narrate(text, voice, speed, cache_dir, lang="en"):
     global _kokoro
     import hashlib
-    key = re.sub(r"[^a-z0-9]+", "_", text.lower())[:40] + "_" + hashlib.md5(("%s|%s|%s" % (text, voice, speed)).encode()).hexdigest()[:10]
+    key = re.sub(r"[^a-z0-9]+", "_", text.lower())[:40] + "_" + hashlib.md5(("%s|%s|%s|%s" % (text, voice, speed, lang)).encode()).hexdigest()[:10]
     path = os.path.join(cache_dir, key + ".npy")
     if os.path.exists(path):
         return np.load(path)
     if _kokoro is None:
         from kokoro_onnx import Kokoro
         _kokoro = Kokoro(MODEL, VOICES)
-    samples, sr = _kokoro.create(text, voice=voice, speed=speed, lang="en-us")
+    samples, sr = _kokoro.create(text, voice=voice, speed=speed, lang=LANG_CODE[lang])
     assert sr == SR
     samples = samples.astype(np.float32)
     np.save(path, samples)
@@ -117,11 +121,11 @@ def wrap(text, font, maxw, draw):
 def caption_png(text, path):
     im = Image.new("RGBA", (OW, OH), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
-    font = ImageFont.truetype(FONT_M, 40)
-    lines = wrap(text, font, 1020, d)
-    lh = 56
+    font = ImageFont.truetype(FONT_M, CAP_FONT)
+    lines = wrap(text, font, CAP_MAXW, d)
+    lh = LH
     bh = lh * len(lines) + 30
-    y0 = 30  # captions sit in the sky so they never cover the characters
+    y0 = CAP_Y  # captions sit in the sky so they never cover the characters
     wmax = max(d.textlength(l, font=font) for l in lines)
     x0, x1 = (OW - wmax) / 2 - 34, (OW + wmax) / 2 + 34
     d.rounded_rectangle([x0, y0, x1, y0 + bh], radius=30, fill=(20, 18, 48, 190))
@@ -135,16 +139,16 @@ def card_png(lines, path, big=True):
     """title / end card: transparent overlay with centered text block."""
     im = Image.new("RGBA", (OW, OH), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
-    f1 = ImageFont.truetype(FONT_B, 76 if big else 64)
-    f2 = ImageFont.truetype(FONT_M, 38)
+    f1 = ImageFont.truetype(FONT_B, TITLE_FONT)
+    f2 = ImageFont.truetype(FONT_M, 38 if not SHORT else 34)
     blocks = []
     for kind, text in lines:
         f = f1 if kind == "h" else f2
-        ls = wrap(text, f, 1000, d)
-        blocks.append((f, ls, 92 if kind == "h" else 54))
+        ls = wrap(text, f, OW - 100 if SHORT else 1000, d)
+        blocks.append((f, ls, int(TITLE_FONT * 1.2) + (14 if LH > 60 else 0) if kind == "h" else LH - 2))
     total = sum(len(ls) * lh for f, ls, lh in blocks) + 60
     wmax = max(d.textlength(l, font=f) for f, ls, lh in blocks for l in ls)
-    cy = 190
+    cy = CARD_Y
     d.rounded_rectangle([(OW - wmax) / 2 - 56, cy - 36, (OW + wmax) / 2 + 56, cy - 36 + total + 40],
                         radius=44, fill=(20, 18, 48, 175))
     y = cy
@@ -165,12 +169,13 @@ MOTIONS = [
 ]
 
 
-def render_scene(png, overlays, dur, motion_idx, out_path):
+def render_scene(png, overlays, dur, motion_idx, out_path, crop_x=None):
     """overlays: list of (png, t0, t1)."""
     N = max(2, int(round(dur * FPS)))
     dur = N / FPS
     motion = MOTIONS[motion_idx % 4].replace("{N}", str(N))
-    chains = ["[0:v]zoompan=%s:d=%d:s=%dx%d:fps=%d,format=yuv420p[v0]" % (motion, N, OW, OH, FPS)]
+    pre = "crop=810:1440:%d:0," % crop_x if crop_x is not None else ""
+    chains = ["[0:v]%szoompan=%s:d=%d:s=%dx%d:fps=%d,format=yuv420p[v0]" % (pre, motion, N, OW, OH, FPS)]
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", png]
     last = "v0"
     for i, (op, t0, t1) in enumerate(overlays):
@@ -186,13 +191,30 @@ def render_scene(png, overlays, dur, motion_idx, out_path):
     return dur
 
 
+def focal_x(art_spec):
+    xs = [c[1] for c in art_spec.get("chars", [])]
+    fx = (sum(xs) / len(xs) if xs else 0.5) * 2560
+    return int(max(0, min(2560 - 810, fx - 405)))
+
+
 def main(story_path, outdir):
+    global OW, OH, SHORT, CAP_FONT, CAP_MAXW, CAP_Y, CARD_Y, TITLE_FONT, LH
     story = json.load(open(story_path))
+    lang = story.get("lang", "en")
+    SHORT = story.get("format", "long") == "short"
+    if SHORT:
+        OW, OH, CAP_FONT, CAP_MAXW, CAP_Y, CARD_Y, TITLE_FONT, LH = 720, 1280, 38, 620, 150, 260, 58, 62
+    else:
+        OW, OH, CAP_FONT, CAP_MAXW, CAP_Y, CARD_Y, TITLE_FONT, LH = 1280, 720, 40, 1020, 30, 190, 76, 56
+    if lang in ("hi", "mr"):
+        LH += 10
+    LEAD, TAIL, T_LEAD, T_TRAIL, END_DUR, GAP = (0.4, 0.7, 0.5, 0.8, 2.6, 0.35) if SHORT else (0.7, 1.4, 0.9, 1.6, 5.5, 0.45)
+    MAXCH = 56 if SHORT else 72
     os.makedirs(outdir, exist_ok=True)
     work = os.path.join(outdir, "work")
     os.makedirs(work, exist_ok=True)
-    voice, speed = story.get("voice", "af_heart"), story.get("speed", 0.9)
-    gap_s, gap_scene = int(0.45 * SR), int(1.0 * SR)
+    voice, speed = story.get("voice", DEFAULT_VOICE[lang]), story.get("speed", 0.9)
+    gap_s = int(GAP * SR)
 
     segs = []  # per scene: dict(png, overlays, dur)
     audio = []
@@ -204,24 +226,25 @@ def main(story_path, outdir):
     # ---- title card
     title_art = story.get("title_art", story["scenes"][0]["art"])
     art.build(title_art, seed=1).save(os.path.join(work, "title.png"))
-    card_png([("h", story["title"]), ("p", "A bedtime story")], os.path.join(work, "title_card.png"))
-    tn = trim_silence(narrate(story["title"] + ".", voice, speed * 0.95, work))
-    tdur = 0.9 + len(tn) / SR + 1.6
-    audio += [silence(0.9), tn, silence(1.6)]
-    segs.append(dict(png=os.path.join(work, "title.png"), overlays=[(os.path.join(work, "title_card.png"), 0.3, tdur - 0.2)], dur=tdur))
+    card_png([("h", story["title"]), ("p", story.get("card_sub", "A bedtime story"))], os.path.join(work, "title_card.png"))
+    tn = trim_silence(narrate(story["title"] + ".", voice, speed * 0.95, work, lang))
+    tdur = T_LEAD + len(tn) / SR + T_TRAIL
+    audio += [silence(T_LEAD), tn, silence(T_TRAIL)]
+    segs.append(dict(png=os.path.join(work, "title.png"), overlays=[(os.path.join(work, "title_card.png"), 0.3, tdur - 0.2)], dur=tdur,
+                     fx=focal_x(title_art)))
     cursor += tdur
 
     # ---- story scenes
     for si, sc in enumerate(story["scenes"]):
         png = os.path.join(work, "scene%02d.png" % si)
         art.build(sc["art"], seed=si + 11).save(png)
-        t = 0.7
-        parts = [silence(0.7)]
+        t = LEAD
+        parts = [silence(LEAD)]
         overlays = []
         for ti, sentence in enumerate(sc["text"]):
-            a = trim_silence(narrate(sentence, voice, speed, work))
+            a = trim_silence(narrate(sentence, voice, speed, work, lang))
             # caption chunks (<= ~76 chars each) share the sentence time by length
-            n_ch = max(1, math.ceil(len(sentence) / 72))
+            n_ch = max(1, math.ceil(len(sentence) / MAXCH))
             target = len(sentence) / n_ch
             chunks, cur = [], ""
             for w in sentence.split():
@@ -243,18 +266,18 @@ def main(story_path, outdir):
                 tt += share
             parts += [a, silence(gap_s / SR)]
             t += dur_a + gap_s / SR
-        tail = gap_scene / SR + 0.4
-        parts.append(silence(tail))
-        dur = t + tail
+        parts.append(silence(TAIL))
+        dur = t + TAIL
         audio += parts
-        segs.append(dict(png=png, overlays=overlays, dur=dur))
+        segs.append(dict(png=png, overlays=overlays, dur=dur, fx=focal_x(sc["art"])))
 
     # ---- end card
     art.build(story.get("end_art", story["scenes"][-1]["art"]), seed=99).save(os.path.join(work, "end.png"))
-    card_png([("h", "The End"), ("p", story.get("end_line", "Sweet dreams, little one."))], os.path.join(work, "end_card.png"))
-    edur = 5.5
+    card_png([("h", story.get("end_title", "The End")), ("p", story.get("end_line", "Sweet dreams, little one."))], os.path.join(work, "end_card.png"))
+    edur = END_DUR
     audio.append(silence(edur))
-    segs.append(dict(png=os.path.join(work, "end.png"), overlays=[(os.path.join(work, "end_card.png"), 0.4, edur - 0.2)], dur=edur))
+    segs.append(dict(png=os.path.join(work, "end.png"), overlays=[(os.path.join(work, "end_card.png"), 0.4, edur - 0.2)], dur=edur,
+                     fx=focal_x(story.get("end_art", story["scenes"][-1]["art"]))))
 
     # ---- audio mix
     narr = np.concatenate(audio)
@@ -270,7 +293,7 @@ def main(story_path, outdir):
     files = []
     for i, sg in enumerate(segs):
         f = os.path.join(work, "seg%02d.mp4" % i)
-        sg["dur"] = render_scene(sg["png"], sg["overlays"], sg["dur"], i, f)
+        sg["dur"] = render_scene(sg["png"], sg["overlays"], sg["dur"], i, f, crop_x=sg["fx"] if SHORT else None)
         files.append(f)
         print("scene", i + 1, "of", len(segs), "done", flush=True)
     lst = os.path.join(work, "list.txt")
@@ -283,7 +306,8 @@ def main(story_path, outdir):
          "-c:v", "copy", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2",
          "-shortest", "-movflags", "+faststart", tmp])
     os.rename(tmp, final)
-    print("FINAL", final, os.path.getsize(final) // 1024, "KB", sum(s["dur"] for s in segs), "s")
+    total = sum(s["dur"] for s in segs)
+    print("FINAL", final, os.path.getsize(final) // 1024, "KB", round(total, 1), "s", "(SHORT over 60s!)" if SHORT and total > 60 else "")
 
 
 if __name__ == "__main__":

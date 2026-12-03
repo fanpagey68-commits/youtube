@@ -210,5 +210,126 @@
     "And Olive wrote three words in her big notebook. \"Case closed. Solved by following the clues.\""
    ]
   }
- ]
+ ],
+ "short": {
+  "title": "Olive the Owl and the Missing Acorns",
+  "yt_title": "Olive the Owl and the Missing Acorns | Mystery for Kids #Shorts",
+  "end_line": "Look for clues before you blame a friend.",
+  "card_sub": "A kids' mystery",
+  "end_title": "The End",
+  "description": "A quick, friendly mystery for kids: where did Mina's acorns go? Olive the owl follows the clues. #Shorts #kidsstories #mystery\n\nAn original story with illustrations and soft music. Narrated with a computer-generated voice.",
+  "tags": [
+   "shorts",
+   "mystery story for kids",
+   "detective story",
+   "kids story",
+   "story time",
+   "moral stories for kids",
+   "cartoon story"
+  ],
+  "texts": [
+   [
+    "It was autumn, and Olive the owl was the best detective in the forest.",
+    "Mina the mouse ran up. \"Help! All my fifty acorns have disappeared!\""
+   ],
+   [
+    "Olive found tiny footprints with a thin line beside each one, like a dragged tail.",
+    "They led to Freddy the fox. But Freddy said, \"My paws are big. These prints are tiny!\""
+   ],
+   [
+    "Everyone looked at Mina's long, thin tail.",
+    "\"Did you do anything unusual last night?\" asked Olive."
+   ],
+   [
+    "Mina remembered. During the storm, she had moved the acorns to a dry log, and then forgotten!",
+    "\"Case closed,\" wrote Olive. \"Never blame a friend without proof.\""
+   ]
+  ],
+  "art": [
+   {
+    "sky": "dusk",
+    "set": [
+     "autumn",
+     "trees",
+     "leaves",
+     "acorns"
+    ],
+    "chars": [
+     [
+      "owl",
+      0.5,
+      "happy",
+      1.1
+     ]
+    ]
+   },
+   {
+    "sky": "dusk",
+    "set": [
+     "autumn",
+     "trees",
+     "leaves"
+    ],
+    "chars": [
+     [
+      "owl",
+      0.435,
+      "happy",
+      0.8
+     ],
+     [
+      "mouse",
+      0.565,
+      "sad",
+      0.8
+     ]
+    ]
+   },
+   {
+    "sky": "dusk",
+    "set": [
+     "autumn",
+     "trees",
+     "leaves"
+    ],
+    "chars": [
+     [
+      "owl",
+      0.435,
+      "happy",
+      0.8
+     ],
+     [
+      "fox",
+      0.565,
+      "surprised",
+      0.8
+     ]
+    ]
+   },
+   {
+    "sky": "dusk",
+    "set": [
+     "autumn",
+     "trees",
+     "leaves",
+     "acorns"
+    ],
+    "chars": [
+     [
+      "owl",
+      0.435,
+      "happy",
+      0.8
+     ],
+     [
+      "mouse",
+      0.565,
+      "happy",
+      0.8
+     ]
+    ]
+   }
+  ]
+ }
 }

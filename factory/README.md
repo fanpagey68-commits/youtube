@@ -1,75 +1,174 @@
 # Story-time video factory
 
-Makes narrated, captioned, illustrated kids' story videos (1280x720, 30 fps, AAC) from a small JSON file,
-then publishes them to YouTube as **private, made-for-kids** uploads for the channel owner to review.
+Makes narrated, captioned, illustrated kids' story videos from small JSON files and publishes them to YouTube
+(channel owner: fanpagey68@gmail.com, Windsor.ai YouTube account id `146039`).
+
+Every story ships in **3 languages** (English `en`, Hindi `hi`, Marathi `mr`) and **2 formats**:
+
+| format | size | length | slug |
+|---|---|---|---|
+| long | 1280x720, 30 fps | 2-5 min | `<slug>` (en), `<slug>-hi`, `<slug>-mr` |
+| short (YouTube Shorts) | 720x1280, 30 fps | under 60 s | `<slug>-short`, `<slug>-short-hi`, `<slug>-short-mr` |
+
+All uploads are **public** and **made for kids** (the owner asked for public on 2026-12-03).
+
+## YouTube's daily upload cap (important)
+
+On 2026-12-03 YouTube answered the 10th upload within a day with `HTTP 400 The user has exceeded the number of videos they may upload`.
+This is YouTube's own per-channel 24-hour cap for an unverified channel (not Windsor's API quota). Its size is not published, it rolls over
+24 hours, and phone verification (YouTube Studio > Settings > Channel > Feature eligibility > Verify phone number, only the owner can do it)
+raises it. Rules that follow from this:
+* **Never retry** after that error and never try to get around it. Stop uploading, leave the rest in the queue, say so in the report.
+* Rendering is cheap compared with wasted effort, so uploads and production are decoupled by a queue (`queue.txt`, below).
+* New videos are only produced while fewer than 10 videos are waiting in the queue.
+
+## Daily plan (one scheduled task, 02:39 Asia/Calcutta)
+
+Each run is a fresh cloud session: nothing from earlier sessions exists except this repo. Always set up (section 1) and `git pull` first.
+
+1. **Upload from the queue first** (`queue.txt`, oldest first, one upload at a time). Stop at the first YouTube cap error.
+2. Count what is still queued. If 10 or more videos are queued, skip steps 3-5 and report.
+3. Otherwise write **2 new original English stories** (one bedtime story for little ones, one adventure/mystery for bigger kids). Raise to 6 per day
+   only if the owner says the channel is verified / the cap is higher.
+4. For each new story: Hindi and Marathi translations (`i18n/<slug>.hi.json`, `.mr.json`), then build all 6 variants
+   (en long, en short, hi long, hi short, mr long, mr short). Catch up any older story in `stories/` that lacks a `hi`/`mr` translation file only when nothing new is planned.
+5. Stage the videos on a staging branch, append them to `queue.txt`, upload as many as the cap allows, log them in `titles.txt`, push, report.
+
+Session time budget: about 1 hour of rendering for 2 stories (12 videos). A story run: 6 long videos about 5 min each, shorts about 1.5 min.
+
+## Queue: `queue.txt`
+
+One line per built-but-not-yet-uploaded video: `variant-slug | story slug | lang | format | raw video url`.
+Raw URL = `https://raw.githubusercontent.com/fanpagey68-commits/youtube/<staging branch>/videos/<folder>/<variant-slug>.mp4`.
+After a successful upload remove its line from `queue.txt` and add `date | story | lang | format | video id` to `titles.txt`.
+Get the upload params with `python3 -I upload_params.py <variant-slug> <raw url>`.
 
 ## 1. Set up a fresh session (about 3 minutes)
 
 ```bash
-# code
+git clone --depth 1 https://github.com/fanpagey68-commits/youtube /home/claude/youtube   # call add_repo (owner fanpagey68-commits, repo youtube, access push) first
 cp -r /home/claude/youtube/factory /home/claude/factory
-# python packages (run python with -I afterwards)
 pip install --break-system-packages -q kokoro-onnx soundfile numpy pillow
-# voice model (needs read access to the public repo thewh1teagle/kokoro-onnx: call add_repo owner=thewh1teagle repo=kokoro-onnx access=read first)
+# voice model (call add_repo owner=thewh1teagle repo=kokoro-onnx access=read first)
 mkdir -p /home/claude/models/kokoro && cd /home/claude/models/kokoro
-curl -sSL --fail -o voices-v1.0.bin   https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+curl -sSL --fail -o voices-v1.0.bin       https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
 curl -sSL --fail -o kokoro-v1.0.int8.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx
 ```
 
-`gh release download` does not work in these sessions (GraphQL is blocked); use the curl lines above.
-Check `ffmpeg -version` works; fonts used are Poppins (already on the image).
+`gh release download` does not work (GraphQL is blocked); use curl. Check `ffmpeg -version`. Fonts: Poppins Bold/Medium
+(already on the image) include Devanagari, so Hindi/Marathi captions render with them. Run python with `-I`.
+`pip` needs `--break-system-packages`.
 
-## 2. Write stories
+## 2. Stories
 
-One JSON per story in `/home/claude/factory/stories/<slug>.json` (see `stories/*.json` for examples):
-
+### English base story: `stories/<slug>.json`
 ```json
 {
- "title": "Shown on the title card",
- "slug": "kebab-case-file-name",
- "yt_title": "<= 100 chars, e.g. 'Title | Bedtime Story for Kids'",
- "voice": "af_heart", "speed": 0.9,
- "end_line": "Shown on the end card",
- "description": "YouTube description",
- "tags": ["..."],
+ "title": "Shown on the title card", "slug": "kebab-case", "yt_title": "<= 100 chars | Bedtime Story for Kids",
+ "voice": "af_heart", "speed": 0.9, "end_line": "Shown on the end card",
+ "description": "YouTube description", "tags": ["..."],
  "scenes": [
-   {"art": {"sky": "day", "set": ["trees","flowers"], "chars": [["bunny", 0.4, "happy", 1.0]]},
-    "text": ["One sentence per array item.", "Keep each under about 120 characters."]}
- ]
+  {"art": {"sky": "day", "set": ["trees","flowers"], "chars": [["bunny", 0.4, "happy", 1.0]]},
+   "text": ["One sentence per array item.", "Keep each under about 120 characters."]}
+ ],
+ "short": {
+  "title": "...", "yt_title": "<= 100 chars incl. #Shorts", "end_line": "...", "card_sub": "A bedtime story", "end_title": "The End",
+  "description": "2-3 lines, must contain #Shorts", "tags": ["shorts", "..."],
+  "art": [ 4 scene art objects for the vertical format ],
+  "texts": [ 4 lists of 1-2 sentences ]
+ }
 }
 ```
-
-* `sky`: day, dusk, dawn, night, rainy. For `night`, add `"stars": false` to show a dark, starless sky.
+* `sky`: day, dusk, dawn, night, rainy. `night` + `"stars": false` = dark starless sky.
 * `set` props: clouds, pines, trees, house, fence, pond, path, mushrooms, flowers, puddles, acorns, leaves, autumn, sea, rainbow, fireflies, rain.
-* `chars`: `[kind, x_fraction_0_to_1, mood, scale]`; kinds: bunny, bear, owl, fox, mouse, turtle; moods: happy, sleepy, surprised, sad.
-  At most three characters per scene, spaced at least 0.22 apart.
-* Voices: af_heart (default), af_bella, bf_emma. Slower `speed` (0.85) for bedtime, 0.92 for adventures.
-* Bedtime stories for little ones: 5-6 scenes, 250-330 words. Adventure/mystery stories for bigger kids: 6-7 scenes, 400-550 words.
-* Every story must be **original**: no existing books, shows, songs or characters. Keep it gentle and kind, with a small lesson or a cozy ending.
-  Vary characters, settings, titles and plots from earlier stories; check `titles.txt` and do not repeat a title or plot.
-* `python3 -I -c "import json;json.load(open('stories/X.json'))"` to check JSON is valid before building.
+* `chars`: `[kind, x_fraction, mood, scale]`; kinds bunny, bear, owl, fox, mouse, turtle; moods happy, sleepy, surprised, sad. Max 3 per scene (long format), spaced >= 0.22 apart.
+* English voice af_heart (alternatives af_bella, bf_emma). `speed` 0.85-0.9 bedtime, 0.92 adventures.
+* Bedtime stories: 5-6 scenes, 250-330 words. Adventures/mysteries: 6-7 scenes, 400-550 words.
+* Every story must be **original** (no existing books, shows, songs, characters), gentle and kind, with a small lesson or cozy ending.
+  Check `titles.txt` and do not repeat a title, plot or character pairing too closely.
+* **Short art rules** (portrait crop is only the centre ~half of the landscape picture): scene 1 and last scene = ONE character at
+  x=0.5, scale 1.1; middle scenes = TWO characters at x=0.435 and x=0.565, scale 0.8. Never three. Short text = about 110-130 words total
+  so the video stays under 60 s (build.py prints "SHORT over 60s!" otherwise: shorten the text).
+  Hindi/Marathi Shorts run 10-20% longer than English ones with the same story, so keep their 4 scenes to about 7-8 short sentences in total; three of the first set had to be trimmed and re-rendered.
+
+### Hindi / Marathi: `i18n/<slug>.<lang>.json`
+```json
+{"speed": 0.9,
+ "long":  {"title","yt_title","end_line","description","tags","card_sub","end_title","texts": [[sentences of scene 1], ...]},
+ "short": {"title","yt_title","end_line","description","tags","card_sub","end_title","texts": [[...],[...],[...],[...]]}}
+```
+`long.texts` must have exactly as many scenes as the English story (and sentence lists may differ in count). `short.texts` has 4 scenes.
+See `i18n/benny-bear-and-the-rainy-day.hi.json` for a complete example. Rules:
+* Write natural, simple, child-friendly language, not a word-for-word translation. Keep character names (Benny, Mina...) transliterated into Devanagari.
+  Hindi: use correct gender for the character (e.g. fox Freddy is feminine in the existing Hindi: लोमड़ी). Keep gender consistent with the existing files for recurring characters.
+  Marathi: उंदरीण, कासवीण, कोल्हा, अस्वल, घुबड, ससा are what the existing files use.
+* yt_title ends like `... | बच्चों की कहानी | Hindi Kahani` or `... | लहान मुलांची गोष्ट | Marathi Goshti`; Shorts titles end with ` #Shorts`.
+* `card_sub`: hi "बच्चों की कहानी" / "सोने की कहानी"; mr "लहान मुलांची गोष्ट" / "झोपेची गोष्ट"; `end_title`: "समाप्त".
+* Descriptions: Hindi/Marathi text plus the line saying it is an original story narrated with a computer-generated voice.
+* Marathi is read by the Hindi-trained voice (`hf_alpha`); that is accepted. Avoid long English words inside Hindi/Marathi sentences, the voice mispronounces them.
+  Spell out digits as words.
+* Voices: en af_heart, hi hf_alpha, mr hf_alpha. Speed 0.86-0.92 for hi/mr (slower for bedtime).
+
+Then generate build files:
+```bash
+cd /home/claude/factory
+python3 -I compose_cli.py <slug> en       # English Short  -> stories/<slug>-short.json
+python3 -I compose_cli.py <slug> hi       # stories/<slug>-hi.json and stories/<slug>-short-hi.json
+python3 -I compose_cli.py <slug> mr
+```
+(compose_cli reuses the English art, so scene counts must match; it asserts this.)
 
 ## 3. Build
 
 ```bash
-cd /home/claude/factory && ./run_batch.sh slug1 slug2 ...   # run in the background (nohup ... &) and poll; each story takes ~5-8 minutes
+cd /home/claude/factory
+nohup ./run_batch.sh slugA slugA-short slugB slugB-short ... > /home/claude/out/batch.log 2>&1 &    # then poll with tail -3
+```
+Output: `/home/claude/out/<slug>/<slug>.mp4`. Two CPU cores: a long video takes about 4-8 minutes, a Short about 1.5 minutes.
+Never run two builds at once. Keep polling with short sleeps; always `tail`, never print whole logs.
+
+Check each file before publishing:
+* `ffprobe`: long = 1280x720 h264 + aac; short = 720x1280, duration under 60 s (YouTube Shorts requirement).
+* Loudness near -16 LUFS: `ffmpeg -nostats -i f.mp4 -af ebur128=peak=true -f null - 2>&1 | tail -n 11 | grep -E "^\s+(I|Peak):"`
+* Extract 2 frames (`ffmpeg -ss 3 -i f.mp4 -frames:v 1 f.png`) and look at them: captions at the top, characters fully visible
+  (no cropped characters in Shorts), Devanagari captions drawn properly (no empty boxes).
+
+## 4. Publish (public, made for kids)
+
+Hosting: the Windsor upload needs a public URL (<= 100 MB). Videos are committed to a **staging branch** `stage-<YYYYMMDD>-<HHMM>` (the name must be unique per push; force-push is blocked) (not `main`, so `main` stays small),
+and the raw URL is used:
+
+```bash
+cd /home/claude/youtube
+git checkout -q -B stage-<YYYYMMDD>-<HHMM> main
+mkdir -p videos/<YYYYMMDD> && cp /home/claude/out/<slug>/<slug>.mp4 ... videos/<YYYYMMDD>/
+git add videos && git -c user.name=Claude -c user.email=noreply@anthropic.com commit -m "Stage videos for upload" && git -c push.negotiate=true push origin stage-<YYYYMMDD>-<HHMM>
+curl -sSI https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-<YYYYMMDD>-<HHMM>/videos/<YYYYMMDD>/<slug>.mp4 | grep -E "^HTTP/2|content-length"   # expect 200 and the file size
+```
+A "push negotiation failed" warning is harmless. Releases, force-pushes and branch deletion are blocked in these sessions, so staging branches stay
+(the owner can delete old `stage-*` branches in GitHub to free space). Then go back to `git checkout main`.
+Do not commit mp4 files to `main`.
+
+Upload with the Windsor.ai connector (`mcp__Windsor_ai__execute_action`, load with ToolSearch first): connector `youtube`, action `upload_video`, account `146039`,
+params from `python3 -I upload_params.py <variant-slug> <raw url>`: `video_url`, `title` (= `yt_title` of that story JSON), `description`, `tags`, `category_id` "24",
+**`made_for_kids`: true, `privacy_status`: "public"**. Shorts descriptions contain `#Shorts`. Upload one video per call (parallel calls are fine until the cap is hit).
+On the cap error stop (see above). To fix a video afterwards use `update_video_details` (video_id, privacy_status, title...).
+
+Record every returned video id in `titles.txt`, drop uploaded lines from `queue.txt`, and push `main` with the new story/i18n files:
+```bash
+cd /home/claude/youtube && git checkout -q main && git pull -q --rebase && cp -r /home/claude/factory/stories /home/claude/factory/i18n factory/ && cp /home/claude/factory/*.py /home/claude/factory/*.sh /home/claude/factory/README.md factory/
+# edit factory/titles.txt and factory/queue.txt, then:
+git add factory && git -c user.name=Claude -c user.email=noreply@anthropic.com commit -m "Add stories and upload log" && git -c push.negotiate=true push origin main
 ```
 
-Output: `/home/claude/out/<slug>/<slug>.mp4`. Text-to-speech is the slow part (about 1.7x slower than real time, two CPU cores).
-
-Check each file before publishing: `ffprobe` shows 1280x720 h264 + aac and sensible duration; `ffmpeg -i f.mp4 -af ebur128=peak=true -f null - 2>&1 | tail -n 11`
-shows integrated loudness near -16 LUFS (use tail, never print the whole log); extract 2 frames and look at them (captions at the top, characters fully visible).
-
-## 4. Publish
-
-1. Copy each mp4 to `/home/claude/youtube/videos/<YYYY-MM-DD>/<slug>.mp4` and add a line to `titles.txt`, then commit and push to `main`
-   (`git -c push.negotiate=true push`; a "push negotiation failed" warning is harmless). Release creation is blocked in these sessions, so files are hosted as committed files.
-   Call `add_repo` (owner fanpagey68-commits, repo youtube, access push) first, then clone with `git clone --depth 1`.
-2. The public URL is `https://raw.githubusercontent.com/fanpagey68-commits/youtube/main/videos/<YYYY-MM-DD>/<slug>.mp4`. Check it returns HTTP 200 with the right content-length.
-3. Upload with the Windsor.ai connector: `execute_action`, connector `youtube`, action `upload_video`, account `146039` (fanpagey68@gmail.com), params:
-   `video_url`, `title` (= yt_title), `description`, `tags`, `category_id` "24", **`made_for_kids`: true, `privacy_status`: "private"** (never public unless the owner says so in chat).
-4. Record the returned video id next to the title in `titles.txt` and push again.
+`titles.txt`: one line per uploaded video: `date | story slug | lang | long/short | youtube id`. The English step reads it (and `stories/*.json` titles) so it never repeats a title.
 
 ## 5. Report
 
-Tell the owner (SendUserMessage) how many videos were uploaded, with titles and YouTube links, and anything that failed. Do not retry policy denials.
+Tell the owner (SendUserMessage) how many videos were uploaded per language, with titles and YouTube links, and anything that failed.
+Do not retry policy denials. If something fails, fix it, or report it, and carry on with the rest.
+
+## Known risks / notes
+* YouTube may treat very repetitive, mass-produced videos as low-value; keep stories, characters and art varied.
+* Marathi uses a Hindi-trained voice, so pronunciation is good but not perfect; the owner should listen to a few.
+* Sessions are not persistent: models, packages, `/home/claude/out` vanish between runs. Only the repo survives.

@@ -1,79 +1,384 @@
 {
+ "title": "Pip and the Sleepy Stars",
+ "slug": "pip-and-the-sleepy-stars",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "end_line": "Goodnight, little one. Sweet dreams.",
+ "description": "A gentle bedtime story for little ones. Pip the rabbit finds that the stars have fallen asleep, and with the help of two kind friends, learns that thank-yous and good friends make everything shine brighter.",
+ "tags": [
+  "bedtime story",
+  "story time for kids",
+  "stories for kids",
+  "kids bedtime stories",
+  "toddler stories",
+  "read aloud",
+  "cartoon story",
+  "sleepy stories"
+ ],
+ "scenes": [
+  {
+   "art": {
+    "sky": "dusk",
+    "set": [
+     "clouds",
+     "flowers",
+     "house",
+     "trees"
+    ],
+    "chars": [
+     [
+      "bunny",
+      0.38,
+      "happy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "Once upon a time, in a little green valley, there lived a small rabbit named Pip.",
+    "Pip had soft white fur, two very long ears, and a very big imagination.",
+    "Every evening, when the sun turned orange, Pip hopped up the hill to watch the sky."
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "stars": false,
+    "set": [
+     "clouds",
+     "pines",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "bunny",
+      0.45,
+      "surprised",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "But tonight, something was different.",
+    "The sky was getting dark, but the stars were not shining. Not a single one!",
+    "Pip's ears drooped. \"Oh dear,\" said Pip. \"The stars have fallen asleep!\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "stars": false,
+    "set": [
+     "clouds",
+     "trees",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "bunny",
+      0.3,
+      "sad",
+      1.0
+     ],
+     [
+      "owl",
+      0.68,
+      "happy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "Just then, Pip heard a soft voice. \"Whooo is there?\"",
+    "It was Olive the owl, who lived in the tallest tree.",
+    "\"Hello, Olive,\" said Pip. \"The stars are sleeping, and I do not know how to wake them.\"",
+    "Olive thought for a moment. \"Stars love to hear kind words,\" she said. \"Let's ask our friends to help.\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "stars": false,
+    "set": [
+     "clouds",
+     "pond",
+     "flowers",
+     "mushrooms"
+    ],
+    "chars": [
+     [
+      "bunny",
+      0.22,
+      "happy",
+      0.95
+     ],
+     [
+      "owl",
+      0.5,
+      "happy",
+      0.85
+     ],
+     [
+      "turtle",
+      0.8,
+      "happy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "So they hurried down to the pond, where Tilly the turtle was floating on a lily pad.",
+    "\"We need to wake the stars,\" said Pip. \"Will you help us, Tilly?\"",
+    "\"Of course,\" said Tilly, very slowly. \"But we must be very, very gentle.\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "stars": false,
+    "set": [
+     "clouds",
+     "pines",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "bunny",
+      0.3,
+      "happy",
+      1.0
+     ],
+     [
+      "owl",
+      0.5,
+      "happy",
+      0.9
+     ],
+     [
+      "turtle",
+      0.72,
+      "happy",
+      0.95
+     ]
+    ]
+   },
+   "text": [
+    "The three friends stood together at the top of the hill.",
+    "Pip took a deep breath. \"Dear stars,\" Pip whispered. \"Thank you for shining every night.\"",
+    "\"Thank you for keeping us company,\" said Olive.",
+    "\"And thank you for being so beautiful,\" said Tilly."
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "pines",
+     "fireflies",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "bunny",
+      0.3,
+      "surprised",
+      1.0
+     ],
+     [
+      "owl",
+      0.5,
+      "surprised",
+      0.9
+     ],
+     [
+      "turtle",
+      0.72,
+      "surprised",
+      0.95
+     ]
+    ]
+   },
+   "text": [
+    "And then, something magical happened.",
+    "One by one, tiny lights began to twinkle in the sky.",
+    "First one star, then two, then ten, then a hundred, then a thousand!",
+    "The whole sky sparkled like a bowl of silver glitter."
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "pines",
+     "fireflies",
+     "flowers",
+     "pond"
+    ],
+    "chars": [
+     [
+      "bunny",
+      0.3,
+      "happy",
+      1.0
+     ],
+     [
+      "owl",
+      0.5,
+      "happy",
+      0.9
+     ],
+     [
+      "turtle",
+      0.76,
+      "happy",
+      0.95
+     ]
+    ]
+   },
+   "text": [
+    "\"You did it, Pip!\" cheered Olive.",
+    "\"We did it together,\" smiled Pip.",
+    "\"Good friends make everything shine a little brighter,\" said Tilly."
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "house",
+     "flowers",
+     "fireflies",
+     "fence"
+    ],
+    "chars": [
+     [
+      "bunny",
+      0.38,
+      "sleepy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "Pip hopped home with a happy heart.",
+    "Pip snuggled into bed, and looked out the window at the twinkling stars.",
+    "\"Goodnight, stars,\" Pip whispered. \"Goodnight, Olive. Goodnight, Tilly.\"",
+    "And with a yawn, a smile, and a cozy little sigh, Pip fell fast asleep."
+   ]
+  }
+ ],
+ "short": {
   "title": "Pip and the Sleepy Stars",
-  "slug": "pip-and-the-sleepy-stars",
-  "voice": "af_heart",
-  "speed": 0.9,
-  "end_line": "Goodnight, little one. Sweet dreams.",
-  "description": "A gentle bedtime story for little ones. Pip the rabbit finds that the stars have fallen asleep, and with the help of two kind friends, learns that thank-yous and good friends make everything shine brighter.",
-  "tags": ["bedtime story", "story time for kids", "stories for kids", "kids bedtime stories", "toddler stories", "read aloud", "cartoon story", "sleepy stories"],
-  "scenes": [
-    {
-      "art": {"sky": "dusk", "set": ["clouds", "flowers", "house", "trees"], "chars": [["bunny", 0.38, "happy", 1.0]]},
-      "text": [
-        "Once upon a time, in a little green valley, there lived a small rabbit named Pip.",
-        "Pip had soft white fur, two very long ears, and a very big imagination.",
-        "Every evening, when the sun turned orange, Pip hopped up the hill to watch the sky."
-      ]
-    },
-    {
-      "art": {"sky": "night", "stars": false, "set": ["clouds", "pines", "flowers"], "chars": [["bunny", 0.45, "surprised", 1.0]]},
-      "text": [
-        "But tonight, something was different.",
-        "The sky was getting dark, but the stars were not shining. Not a single one!",
-        "Pip's ears drooped. \"Oh dear,\" said Pip. \"The stars have fallen asleep!\""
-      ]
-    },
-    {
-      "art": {"sky": "night", "stars": false, "set": ["clouds", "trees", "flowers"], "chars": [["bunny", 0.3, "sad", 1.0], ["owl", 0.68, "happy", 1.0]]},
-      "text": [
-        "Just then, Pip heard a soft voice. \"Whooo is there?\"",
-        "It was Olive the owl, who lived in the tallest tree.",
-        "\"Hello, Olive,\" said Pip. \"The stars are sleeping, and I do not know how to wake them.\"",
-        "Olive thought for a moment. \"Stars love to hear kind words,\" she said. \"Let's ask our friends to help.\""
-      ]
-    },
-    {
-      "art": {"sky": "night", "stars": false, "set": ["clouds", "pond", "flowers", "mushrooms"], "chars": [["bunny", 0.22, "happy", 0.95], ["owl", 0.5, "happy", 0.85], ["turtle", 0.8, "happy", 1.0]]},
-      "text": [
-        "So they hurried down to the pond, where Tilly the turtle was floating on a lily pad.",
-        "\"We need to wake the stars,\" said Pip. \"Will you help us, Tilly?\"",
-        "\"Of course,\" said Tilly, very slowly. \"But we must be very, very gentle.\""
-      ]
-    },
-    {
-      "art": {"sky": "night", "stars": false, "set": ["clouds", "pines", "flowers"], "chars": [["bunny", 0.3, "happy", 1.0], ["owl", 0.5, "happy", 0.9], ["turtle", 0.72, "happy", 0.95]]},
-      "text": [
-        "The three friends stood together at the top of the hill.",
-        "Pip took a deep breath. \"Dear stars,\" Pip whispered. \"Thank you for shining every night.\"",
-        "\"Thank you for keeping us company,\" said Olive.",
-        "\"And thank you for being so beautiful,\" said Tilly."
-      ]
-    },
-    {
-      "art": {"sky": "night", "set": ["pines", "fireflies", "flowers"], "chars": [["bunny", 0.3, "surprised", 1.0], ["owl", 0.5, "surprised", 0.9], ["turtle", 0.72, "surprised", 0.95]]},
-      "text": [
-        "And then, something magical happened.",
-        "One by one, tiny lights began to twinkle in the sky.",
-        "First one star, then two, then ten, then a hundred, then a thousand!",
-        "The whole sky sparkled like a bowl of silver glitter."
-      ]
-    },
-    {
-      "art": {"sky": "night", "set": ["pines", "fireflies", "flowers", "pond"], "chars": [["bunny", 0.3, "happy", 1.0], ["owl", 0.5, "happy", 0.9], ["turtle", 0.76, "happy", 0.95]]},
-      "text": [
-        "\"You did it, Pip!\" cheered Olive.",
-        "\"We did it together,\" smiled Pip.",
-        "\"Good friends make everything shine a little brighter,\" said Tilly."
-      ]
-    },
-    {
-      "art": {"sky": "night", "set": ["house", "flowers", "fireflies", "fence"], "chars": [["bunny", 0.38, "sleepy", 1.0]]},
-      "text": [
-        "Pip hopped home with a happy heart.",
-        "Pip snuggled into bed, and looked out the window at the twinkling stars.",
-        "\"Goodnight, stars,\" Pip whispered. \"Goodnight, Olive. Goodnight, Tilly.\"",
-        "And with a yawn, a smile, and a cozy little sigh, Pip fell fast asleep."
-      ]
-    }
+  "yt_title": "Pip and the Sleepy Stars | Bedtime Story for Kids #Shorts",
+  "end_line": "Goodnight, little one.",
+  "card_sub": "A bedtime story",
+  "end_title": "The End",
+  "description": "A very short bedtime story: the stars have fallen asleep, and Pip the rabbit knows just how to wake them. #Shorts #bedtimestory #kidsstories\n\nAn original story with illustrations and soft music. Narrated with a computer-generated voice.",
+  "tags": [
+   "shorts",
+   "bedtime story",
+   "sleepy story",
+   "kids story",
+   "story time",
+   "stories for kids",
+   "goodnight story"
+  ],
+  "texts": [
+   [
+    "Pip the rabbit loved to watch the sky each evening.",
+    "But tonight the stars were not shining. \"Oh dear,\" said Pip. \"The stars have fallen asleep!\""
+   ],
+   [
+    "Olive the owl hooted softly. \"Stars love to hear kind words,\" she said.",
+    "\"Let us thank them together.\""
+   ],
+   [
+    "\"Dear stars, thank you for shining every night,\" whispered Pip.",
+    "One by one, tiny lights began to twinkle, then a hundred, then a thousand!"
+   ],
+   [
+    "Pip hopped home with a happy heart, and snuggled into bed.",
+    "\"Goodnight, stars,\" Pip whispered, and fell fast asleep."
+   ]
+  ],
+  "art": [
+   {
+    "sky": "dusk",
+    "set": [
+     "clouds",
+     "flowers",
+     "trees"
+    ],
+    "chars": [
+     [
+      "bunny",
+      0.5,
+      "happy",
+      1.1
+     ]
+    ]
+   },
+   {
+    "sky": "night",
+    "stars": false,
+    "set": [
+     "clouds",
+     "pines",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "bunny",
+      0.435,
+      "sad",
+      0.8
+     ],
+     [
+      "owl",
+      0.565,
+      "happy",
+      0.8
+     ]
+    ]
+   },
+   {
+    "sky": "night",
+    "set": [
+     "pines",
+     "fireflies",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "bunny",
+      0.435,
+      "surprised",
+      0.8
+     ],
+     [
+      "owl",
+      0.565,
+      "surprised",
+      0.8
+     ]
+    ]
+   },
+   {
+    "sky": "night",
+    "set": [
+     "house",
+     "flowers",
+     "fireflies"
+    ],
+    "chars": [
+     [
+      "bunny",
+      0.5,
+      "sleepy",
+      1.1
+     ]
+    ]
+   }
   ]
+ }
 }

@@ -247,5 +247,118 @@
     "And as the sun sank into the sea, the three friends watched the sky turn pink and gold, knowing that every big adventure begins with one small step."
    ]
   }
- ]
+ ],
+ "short": {
+  "title": "Tilly Turtle and the Journey to the Sea",
+  "yt_title": "Tilly Turtle and the Journey to the Sea | Adventure for Kids #Shorts",
+  "end_line": "Every big adventure begins with one small step.",
+  "card_sub": "An adventure story",
+  "end_title": "The End",
+  "description": "A short adventure about courage: Tilly the turtle is slow, but she is determined to see the sea. #Shorts #kidsstories #adventure\n\nAn original story with illustrations and soft music. Narrated with a computer-generated voice.",
+  "tags": [
+   "shorts",
+   "adventure story for kids",
+   "story time",
+   "courage story",
+   "never give up",
+   "moral stories for kids",
+   "cartoon story"
+  ],
+  "texts": [
+   [
+    "Tilly the turtle dreamed of seeing the sea. \"It is too far,\" said the other animals.",
+    "\"Maybe,\" said Tilly. \"But I will not know unless I try.\""
+   ],
+   [
+    "Pip the rabbit hopped along to join her. At the Big Grey Hill, Pip could hop up easily.",
+    "Tilly took one tiny step, then another. It took all afternoon, but she reached the top!"
+   ],
+   [
+    "At the wide river, Pip could not swim. \"Climb onto my shell,\" said Tilly.",
+    "Turtles are very good at water. Splish, splash, splish, they crossed it together."
+   ],
+   [
+    "And there it was: the sea, sparkling and wide. Tilly's eyes filled with happy tears.",
+    "\"It does not matter how fast you go,\" she said. \"It only matters that you keep going.\""
+   ]
+  ],
+  "art": [
+   {
+    "sky": "day",
+    "set": [
+     "pond",
+     "trees",
+     "clouds",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "turtle",
+      0.5,
+      "happy",
+      1.1
+     ]
+    ]
+   },
+   {
+    "sky": "day",
+    "set": [
+     "pines",
+     "clouds",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "turtle",
+      0.435,
+      "sad",
+      0.8
+     ],
+     [
+      "bunny",
+      0.565,
+      "happy",
+      0.8
+     ]
+    ]
+   },
+   {
+    "sky": "dawn",
+    "set": [
+     "pond",
+     "trees",
+     "clouds"
+    ],
+    "chars": [
+     [
+      "turtle",
+      0.435,
+      "happy",
+      0.8
+     ],
+     [
+      "bunny",
+      0.565,
+      "sad",
+      0.8
+     ]
+    ]
+   },
+   {
+    "sky": "dusk",
+    "set": [
+     "sea",
+     "clouds"
+    ],
+    "chars": [
+     [
+      "turtle",
+      0.5,
+      "happy",
+      1.1
+     ]
+    ]
+   }
+  ]
+ }
 }
