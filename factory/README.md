@@ -22,6 +22,14 @@ raises it. Rules that follow from this:
 * Rendering is cheap compared with wasted effort, so uploads and production are decoupled by a queue (`queue.txt`, below).
 * New videos are only produced while fewer than 10 videos are waiting in the queue.
 
+### A second limit: Windsor's own upload capacity
+
+On 2026-12-05 (02:41 Asia/Calcutta) the first upload of the run was refused with
+`Windsor's daily YouTube upload capacity is used up. It resets at midnight Pacific Time.`
+This is a different limit from the channel cap above, and phone verification is not expected to change it. Treat it the same way:
+stop uploading, no retry in that run, no other upload route, leave the queue as it is and report it.
+Midnight Pacific is 13:30 Asia/Calcutta in winter (12:30 during US daylight time), so a run at 02:39 falls late in Windsor's day.
+
 ## Daily plan (one scheduled task, 02:39 Asia/Calcutta)
 
 Each run is a fresh cloud session: nothing from earlier sessions exists except this repo. Always set up (section 1) and `git pull` first.
