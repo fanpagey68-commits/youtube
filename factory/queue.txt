@@ -1,14 +1,4 @@
 # variant-slug | story slug | lang | format | raw video url      (built videos waiting for upload; oldest first; remove a line after a successful upload and log it in titles.txt)
-benny-bear-and-the-rainy-day-short-hi | benny-bear-and-the-rainy-day | hi | short | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261203-b/videos/20261203/benny-bear-and-the-rainy-day-short-hi.mp4
-freddy-fox-says-sorry-short | freddy-fox-says-sorry | en | short | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261203-c/videos/20261203/freddy-fox-says-sorry-short.mp4
-freddy-fox-says-sorry-hi | freddy-fox-says-sorry | hi | long | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261203-c/videos/20261203/freddy-fox-says-sorry-hi.mp4
-freddy-fox-says-sorry-short-hi | freddy-fox-says-sorry | hi | short | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261203-c/videos/20261203/freddy-fox-says-sorry-short-hi.mp4
-freddy-fox-says-sorry-mr | freddy-fox-says-sorry | mr | long | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261203-c/videos/20261203/freddy-fox-says-sorry-mr.mp4
-freddy-fox-says-sorry-short-mr | freddy-fox-says-sorry | mr | short | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261203-c/videos/20261203/freddy-fox-says-sorry-short-mr.mp4
-mina-mouse-and-the-big-yawn-short | mina-mouse-and-the-big-yawn | en | short | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261203-c/videos/20261203/mina-mouse-and-the-big-yawn-short.mp4
-mina-mouse-and-the-big-yawn-hi | mina-mouse-and-the-big-yawn | hi | long | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261203-c/videos/20261203/mina-mouse-and-the-big-yawn-hi.mp4
-mina-mouse-and-the-big-yawn-short-hi | mina-mouse-and-the-big-yawn | hi | short | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261203-c/videos/20261203/mina-mouse-and-the-big-yawn-short-hi.mp4
-mina-mouse-and-the-big-yawn-mr | mina-mouse-and-the-big-yawn | mr | long | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261203-c/videos/20261203/mina-mouse-and-the-big-yawn-mr.mp4
 mina-mouse-and-the-big-yawn-short-mr | mina-mouse-and-the-big-yawn | mr | short | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261203-c/videos/20261203/mina-mouse-and-the-big-yawn-short-mr.mp4
 olive-the-owl-and-the-missing-acorns-short | olive-the-owl-and-the-missing-acorns | en | short | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261203-c/videos/20261203/olive-the-owl-and-the-missing-acorns-short.mp4
 olive-the-owl-and-the-missing-acorns-hi | olive-the-owl-and-the-missing-acorns | hi | long | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261203-c/videos/20261203/olive-the-owl-and-the-missing-acorns-hi.mp4
