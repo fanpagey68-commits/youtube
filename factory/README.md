@@ -163,6 +163,10 @@ params from `python3 -I upload_params.py <variant-slug> <raw url>`: `video_url`,
 **`made_for_kids`: true, `privacy_status`: "public"**. Shorts descriptions contain `#Shorts`. Upload one video per call (parallel calls are fine until the cap is hit).
 On the cap error stop (see above). To fix a video afterwards use `update_video_details` (video_id, privacy_status, title...).
 
+Hashtags (owner asked on 2026-12-05, to help discovery): `upload_params.py` appends them to the description automatically
+(`hashtags.py`: genre + language set, `#Shorts` for Shorts). Genre comes from the English `yt_title`, so include
+"Bedtime", "Mystery" or "Adventure" there when it applies. Keep hashtags truthful and few.
+
 Record every returned video id in `titles.txt`, drop uploaded lines from `queue.txt`, and push `main` with the new story/i18n files:
 ```bash
 cd /home/claude/youtube && git checkout -q main && git pull -q --rebase && cp -r /home/claude/factory/stories /home/claude/factory/i18n factory/ && cp /home/claude/factory/*.py /home/claude/factory/*.sh /home/claude/factory/README.md factory/
