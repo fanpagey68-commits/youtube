@@ -28,9 +28,10 @@ On 2026-12-05 (02:41 Asia/Calcutta) the first upload of the run was refused with
 `Windsor's daily YouTube upload capacity is used up. It resets at midnight Pacific Time.`
 This is a different limit from the channel cap above, and phone verification is not expected to change it. Treat it the same way:
 stop uploading, no retry in that run, no other upload route, leave the queue as it is and report it.
-Midnight Pacific is 13:30 Asia/Calcutta in winter (12:30 during US daylight time), so a run at 02:39 falls late in Windsor's day.
+Midnight Pacific is 13:30 Asia/Calcutta in winter (12:30 during US daylight time), so a morning run in India falls late in Windsor's day.
+Uploads worked at about 22:05 Asia/Calcutta the same day. If morning runs keep getting this error, tell the owner and suggest about 14:00.
 
-## Daily plan (one scheduled task, 02:39 Asia/Calcutta)
+## Daily plan (one scheduled task, 07:43 Asia/Calcutta; the owner asked for mornings around 8 AM on 2026-12-05)
 
 Each run is a fresh cloud session: nothing from earlier sessions exists except this repo. Always set up (section 1) and `git pull` first.
 
