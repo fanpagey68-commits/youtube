@@ -1,0 +1,375 @@
+{
+ "title": "The Mystery of the Painted Pebbles",
+ "slug": "the-mystery-of-the-painted-pebbles",
+ "yt_title": "The Mystery of the Painted Pebbles | Mystery Story for Kids",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "end_line": "A kind hello can open any door.",
+ "card_sub": "A mystery story",
+ "description": "A friendly mystery for kids. Painted pebbles are appearing on doorsteps! Kiki the frog and Dilly the duck follow the clues to find the secret painter, and discover that sometimes a shy hello looks like a mystery.\n\nAn original story with illustrations, captions and soft lullaby music. Narrated with a computer-generated voice.",
+ "tags": [
+  "mystery story for kids",
+  "detective story",
+  "kids story",
+  "story time",
+  "friendship story",
+  "moral stories for kids",
+  "stories for kids",
+  "cartoon story"
+ ],
+ "scenes": [
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "house",
+     "flowers",
+     "pebbles"
+    ],
+    "chars": [
+     [
+      "frog",
+      0.4,
+      "surprised",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "One bright morning, Kiki the frog opened her front door and very nearly hopped on something.",
+    "It was a small, smooth pebble, painted sunny yellow.",
+    "On it sat a tiny green frog with two big eyes.",
+    "\"That looks just like me!\" said Kiki.",
+    "There was no note and no name. Who could have left it there?",
+    "Kiki loved a good puzzle. She picked up the pebble and hurried off to find her best friend."
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "pond",
+     "trees",
+     "clouds",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "frog",
+      0.48,
+      "happy",
+      1.0
+     ],
+     [
+      "duck",
+      0.73,
+      "surprised",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "Dilly the duck was paddling in the pond. When she saw the pebble, her beak fell open.",
+    "\"I found one too!\" she said.",
+    "Hers was painted blue, with a round white duck in the middle.",
+    "\"So someone knows exactly what we look like,\" said Kiki.",
+    "\"Someone has been watching us,\" said Dilly, and her feathers shivered. \"What if it is a monster?\"",
+    "\"A monster who paints little ducks?\" Kiki grinned. \"Let us find out.\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "trees",
+     "path",
+     "clouds",
+     "flowers",
+     "pebbles"
+    ],
+    "chars": [
+     [
+      "frog",
+      0.36,
+      "surprised",
+      1.0
+     ],
+     [
+      "duck",
+      0.66,
+      "happy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "Kiki laid the two pebbles side by side on the path, and looked at them very carefully.",
+    "\"How strange,\" she said. \"On my pebble, you can see the very top of my head.\"",
+    "\"And on mine, you can see the top of my back,\" said Dilly.",
+    "Kiki hopped up and down. \"Whoever painted these was looking down on us!\"",
+    "\"So our painter likes to sit up high,\" said Dilly, who was starting to enjoy herself.",
+    "Just then, a leaf floated past on the stream, with a fresh blob of green paint on it."
+   ]
+  },
+  {
+   "art": {
+    "sky": "dusk",
+    "set": [
+     "pines",
+     "trees",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "frog",
+      0.38,
+      "happy",
+      1.0
+     ],
+     [
+      "duck",
+      0.64,
+      "surprised",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "The two friends followed the stream uphill, until they came to the tallest tree in the valley.",
+    "By then the sky had turned orange, and the shadows were long.",
+    "\"I do not see anyone,\" whispered Dilly.",
+    "Kiki sat very still. When you cannot see a clue, sometimes you can hear one.",
+    "Swish, swish, tap. Swish, swish, tap.",
+    "It was coming from just behind the tree. Dilly tried to hide behind Kiki, who was much smaller than she was."
+   ]
+  },
+  {
+   "art": {
+    "sky": "dusk",
+    "set": [
+     "trees",
+     "flowers",
+     "pebbles"
+    ],
+    "chars": [
+     [
+      "frog",
+      0.22,
+      "surprised",
+      0.95
+     ],
+     [
+      "duck",
+      0.46,
+      "surprised",
+      0.95
+     ],
+     [
+      "cat",
+      0.74,
+      "sad",
+      0.95
+     ]
+    ]
+   },
+   "text": [
+    "Kiki peeped around the trunk. There sat a little grey cat, holding a paintbrush.",
+    "Beside him was a whole row of bright pebbles.",
+    "When he saw them, he jumped, and his ears went flat.",
+    "\"I am sorry,\" he said. \"I did not mean to frighten anyone.\"",
+    "His name was Nimo, and he had moved to the valley only a week ago.",
+    "\"Every day I watched you from my branch,\" said Nimo. \"I wanted to say hello, but I did not know how. So I painted it instead.\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "dusk",
+    "set": [
+     "trees",
+     "flowers",
+     "pebbles",
+     "fireflies"
+    ],
+    "chars": [
+     [
+      "frog",
+      0.25,
+      "happy",
+      0.95
+     ],
+     [
+      "duck",
+      0.5,
+      "happy",
+      0.95
+     ],
+     [
+      "cat",
+      0.75,
+      "happy",
+      0.95
+     ]
+    ]
+   },
+   "text": [
+    "Dilly looked at her blue pebble, and then she looked at Nimo.",
+    "\"I thought you were a monster,\" she said. \"You are not even a little bit monstery.\"",
+    "Nimo laughed for the first time since he had arrived.",
+    "\"That is the nicest hello anyone has ever given me,\" said Kiki. \"May we say hello back?\"",
+    "Nimo's tail curled up into a happy question mark. Then he nodded."
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "house",
+     "fence",
+     "clouds",
+     "flowers",
+     "pebbles"
+    ],
+    "chars": [
+     [
+      "frog",
+      0.14,
+      "happy",
+      0.85
+     ],
+     [
+      "duck",
+      0.37,
+      "happy",
+      0.85
+     ],
+     [
+      "cat",
+      0.62,
+      "surprised",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "The next morning, Nimo opened his own front door and found two pebbles waiting for him.",
+    "One had a wobbly green frog on it. The other had a very, very round duck.",
+    "Behind the fence, two friends were trying their best not to giggle.",
+    "Nimo held the pebbles close.",
+    "The mystery painter had only been looking for a friend. And now he had two."
+   ]
+  }
+ ],
+ "short": {
+  "title": "The Mystery of the Painted Pebbles",
+  "yt_title": "The Mystery of the Painted Pebbles | Mystery for Kids #Shorts",
+  "end_line": "A kind hello can open any door.",
+  "card_sub": "A mystery story",
+  "end_title": "The End",
+  "description": "A quick mystery for kids: who is leaving painted pebbles on the doorsteps? #Shorts\n\nAn original story with illustrations and soft music. Narrated with a computer-generated voice.",
+  "tags": [
+   "shorts",
+   "mystery story for kids",
+   "detective story",
+   "kids story",
+   "story time",
+   "friendship story",
+   "cartoon story"
+  ],
+  "art": [
+   {
+    "sky": "day",
+    "set": [
+     "house",
+     "flowers",
+     "pebbles"
+    ],
+    "chars": [
+     [
+      "frog",
+      0.5,
+      "surprised",
+      1.1
+     ]
+    ]
+   },
+   {
+    "sky": "day",
+    "set": [
+     "trees",
+     "clouds",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "frog",
+      0.435,
+      "happy",
+      0.75
+     ],
+     [
+      "duck",
+      0.565,
+      "surprised",
+      0.75
+     ]
+    ]
+   },
+   {
+    "sky": "dusk",
+    "set": [
+     "trees",
+     "flowers",
+     "pebbles"
+    ],
+    "chars": [
+     [
+      "frog",
+      0.435,
+      "surprised",
+      0.75
+     ],
+     [
+      "cat",
+      0.565,
+      "sad",
+      0.75
+     ]
+    ]
+   },
+   {
+    "sky": "day",
+    "set": [
+     "clouds",
+     "flowers",
+     "pebbles"
+    ],
+    "chars": [
+     [
+      "cat",
+      0.5,
+      "happy",
+      1.1
+     ]
+    ]
+   }
+  ],
+  "texts": [
+   [
+    "Kiki the frog found a painted pebble on her doorstep.",
+    "Who could have left it there?"
+   ],
+   [
+    "Dilly the duck had one too!",
+    "Both pictures showed them from above. \"Our painter sits up high!\""
+   ],
+   [
+    "By the tallest tree, they found Nimo, the new cat.",
+    "\"I did not know how to say hello,\" he said."
+   ],
+   [
+    "Next morning, Nimo found two pebbles at his own door.",
+    "His new friends were saying hello back."
+   ]
+  ]
+ }
+}

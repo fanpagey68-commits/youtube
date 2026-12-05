@@ -89,8 +89,8 @@ curl -sSL --fail -o kokoro-v1.0.int8.onnx https://github.com/thewh1teagle/kokoro
 }
 ```
 * `sky`: day, dusk, dawn, night, rainy. `night` + `"stars": false` = dark starless sky.
-* `set` props: clouds, pines, trees, house, fence, pond, path, mushrooms, flowers, puddles, acorns, leaves, autumn, sea, rainbow, fireflies, rain.
-* `chars`: `[kind, x_fraction, mood, scale]`; kinds bunny, bear, owl, fox, mouse, turtle; moods happy, sleepy, surprised, sad. Max 3 per scene (long format), spaced >= 0.22 apart.
+* `set` props: clouds, pines, trees, house, fence, pond, path, mushrooms, flowers, puddles, acorns, leaves, autumn, sea, rainbow, fireflies, rain, pebbles.
+* `chars`: `[kind, x_fraction, mood, scale]`; kinds bunny, bear, owl, fox, mouse, turtle, hedgehog, frog, duck, cat; moods happy, sleepy, surprised, sad. Max 3 per scene (long format), spaced >= 0.22 apart.
 * English voice af_heart (alternatives af_bella, bf_emma). `speed` 0.85-0.9 bedtime, 0.92 adventures.
 * Bedtime stories: 5-6 scenes, 250-330 words. Adventures/mysteries: 6-7 scenes, 400-550 words.
 * Every story must be **original** (no existing books, shows, songs, characters), gentle and kind, with a small lesson or cozy ending.

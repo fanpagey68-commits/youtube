@@ -1,0 +1,120 @@
+{
+ "title": "हॅटी आणि रात्रीचे आवाज",
+ "slug": "hattie-hedgehog-and-the-night-time-noises-short-mr",
+ "yt_title": "हॅटी साळू आणि रात्रीचे आवाज | झोपेची गोष्ट #Shorts",
+ "lang": "mr",
+ "format": "short",
+ "voice": "hf_alpha",
+ "speed": 0.95,
+ "end_line": "गोड स्वप्नं.",
+ "card_sub": "झोपेची गोष्ट",
+ "end_title": "समाप्त",
+ "description": "एक छोटीशी झोपेची गोष्ट: रात्री हा आवाज कोणाचा? हॅटी साळू आणि तिचे बाबा शोधून काढतात. #Shorts\n\nचित्रे आणि हलक्या संगीतासह एक मूळ गोष्ट. संगणकीय आवाजात सांगितलेली.",
+ "tags": [
+  "shorts",
+  "झोपेची गोष्ट",
+  "लहान मुलांची गोष्ट",
+  "मराठी गोष्ट",
+  "marathi goshti",
+  "bedtime story marathi",
+  "cartoon story"
+ ],
+ "scenes": [
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "house",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "hedgehog",
+      0.5,
+      "surprised",
+      1.1
+     ]
+    ]
+   },
+   "text": [
+    "इवलीशी हॅटी साळू झोपणारच होती.",
+    "तेवढ्यात आवाज आला, खर्र, खर्र!"
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "trees",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "hedgehog",
+      0.435,
+      "surprised",
+      0.65
+     ],
+     [
+      "hedgehog",
+      0.565,
+      "happy",
+      0.85
+     ]
+    ]
+   },
+   "text": [
+    "“चल, मिळून पाहू,” बाबा म्हणाले.",
+    "ती तर फक्त एक फांदी होती."
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "pines",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "hedgehog",
+      0.435,
+      "surprised",
+      0.65
+     ],
+     [
+      "hedgehog",
+      0.565,
+      "happy",
+      0.85
+     ]
+    ]
+   },
+   "text": [
+    "मग आला टप-टप आणि हूश!",
+    "तो नळ होता, आणि वारा."
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "fireflies",
+     "fence"
+    ],
+    "chars": [
+     [
+      "hedgehog",
+      0.5,
+      "sleepy",
+      1.1
+     ]
+    ]
+   },
+   "text": [
+    "मग घुर्र, फुस्स! बाबा घोरत होते.",
+    "हॅटी हसली आणि झोपी गेली."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "title": "The Mystery of the Painted Pebbles",
+ "slug": "the-mystery-of-the-painted-pebbles-short",
+ "yt_title": "The Mystery of the Painted Pebbles | Mystery for Kids #Shorts",
+ "lang": "en",
+ "format": "short",
+ "voice": "af_heart",
+ "speed": 0.95,
+ "end_line": "A kind hello can open any door.",
+ "card_sub": "A mystery story",
+ "end_title": "The End",
+ "description": "A quick mystery for kids: who is leaving painted pebbles on the doorsteps? #Shorts\n\nAn original story with illustrations and soft music. Narrated with a computer-generated voice.",
+ "tags": [
+  "shorts",
+  "mystery story for kids",
+  "detective story",
+  "kids story",
+  "story time",
+  "friendship story",
+  "cartoon story"
+ ],
+ "scenes": [
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "house",
+     "flowers",
+     "pebbles"
+    ],
+    "chars": [
+     [
+      "frog",
+      0.5,
+      "surprised",
+      1.1
+     ]
+    ]
+   },
+   "text": [
+    "Kiki the frog found a painted pebble on her doorstep.",
+    "Who could have left it there?"
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "trees",
+     "clouds",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "frog",
+      0.435,
+      "happy",
+      0.75
+     ],
+     [
+      "duck",
+      0.565,
+      "surprised",
+      0.75
+     ]
+    ]
+   },
+   "text": [
+    "Dilly the duck had one too!",
+    "Both pictures showed them from above. \"Our painter sits up high!\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "dusk",
+    "set": [
+     "trees",
+     "flowers",
+     "pebbles"
+    ],
+    "chars": [
+     [
+      "frog",
+      0.435,
+      "surprised",
+      0.75
+     ],
+     [
+      "cat",
+      0.565,
+      "sad",
+      0.75
+     ]
+    ]
+   },
+   "text": [
+    "By the tallest tree, they found Nimo, the new cat.",
+    "\"I did not know how to say hello,\" he said."
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "clouds",
+     "flowers",
+     "pebbles"
+    ],
+    "chars": [
+     [
+      "cat",
+      0.5,
+      "happy",
+      1.1
+     ]
+    ]
+   },
+   "text": [
+    "Next morning, Nimo found two pebbles at his own door.",
+    "His new friends were saying hello back."
+   ]
+  }
+ ]
+}

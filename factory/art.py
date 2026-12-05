@@ -28,6 +28,7 @@ HILLS = {
 FUR = {
     "bunny": (245, 238, 232), "bear": (176, 120, 78), "owl": (166, 132, 98),
     "fox": (236, 126, 52), "mouse": (190, 190, 200), "turtle": (110, 180, 110),
+    "hedgehog": (160, 116, 82), "frog": (116, 196, 92), "duck": (252, 250, 238), "cat": (160, 164, 178),
 }
 
 
@@ -252,6 +253,20 @@ class Scene:
             self.ell(x, y - 6, 13, 9, (110, 76, 50))
             self.rect(x - 1.5, y - 18, x + 1.5, y - 10, (90, 64, 44))
 
+    def pebbles(self):
+        """smooth stones with painted dots, in the foreground"""
+        pal = [(255, 208, 72), (92, 168, 236), (244, 118, 150), (132, 204, 118), (180, 140, 232)]
+        spots = [(180, 866), (330, 846), (520, 872), (690, 852), (800, 880), (915, 858), (1090, 874), (1270, 848), (1420, 868)]
+        for i, (x, y) in enumerate(spots):
+            c = pal[i % len(pal)]
+            if self.sky == "night":
+                c = shade(c, 0.75)
+            self.ell(x, y + 5, 36, 20, (60, 96, 66))
+            self.ell(x, y, 34, 21, c)
+            self.ell(x - 12, y - 8, 9, 5, shade(c, 1.35))
+            for dx, dy in [(-8, 5), (6, -2), (16, 7)]:
+                self.ell(x + dx, y + dy, 4.5, 4.5, (255, 255, 255))
+
     def leaves(self, n=28):
         cols = [(222, 126, 52), (236, 170, 60), (190, 84, 48)]
         for _ in range(n):
@@ -378,6 +393,103 @@ class Scene:
         self.ell(x + 140 * s, y - 92 * s, 7 * s, 7 * s, (40, 34, 46))
         self.arc(x + 138 * s, y - 80 * s, 14 * s, 10 * s, 25, 155, (70, 40, 50), 3 * s)
 
+    def _hedgehog(self, x, y, s, fur, belly, mood):
+        spike = shade(fur, 0.68)
+        cy = y - 112 * s
+        for i in range(19):  # prickles around the back
+            a = math.radians(140 + i * (260 / 18))
+            tip = (x + math.cos(a) * 128 * s, cy + math.sin(a) * 130 * s)
+            l = (x + math.cos(a - 0.17) * 84 * s, cy + math.sin(a - 0.17) * 86 * s)
+            r = (x + math.cos(a + 0.17) * 84 * s, cy + math.sin(a + 0.17) * 86 * s)
+            self.poly([l, tip, r], spike)
+        self.ell(x, cy, 94 * s, 100 * s, shade(fur, 0.82))
+        for sx in (-1, 1):
+            self.ell(x + sx * 40 * s, y - 12 * s, 28 * s, 15 * s, shade(fur, 1.15))
+        face_col = shade((246, 222, 190), 1.0 if self.sky != "night" else 0.86)
+        self.ell(x, y - 76 * s, 60 * s, 66 * s, face_col)  # tummy
+        hy = y - 142 * s
+        for sx in (-1, 1):
+            self.ell(x + sx * 56 * s, hy - 42 * s, 20 * s, 20 * s, face_col)
+            self.ell(x + sx * 56 * s, hy - 41 * s, 10 * s, 10 * s, (240, 170, 160))
+        self.ell(x, hy, 70 * s, 62 * s, face_col)
+        self.face(x, hy - 6 * s, s * 0.92, mood, eye_dx=30, nose=(60, 40, 40))
+        for sx in (-1, 1):
+            self.ell(x + sx * 50 * s, y - 84 * s, 17 * s, 24 * s, shade(face_col, 0.93))
+
+    def _frog(self, x, y, s, fur, belly, mood):
+        dark = shade(fur, 0.82)
+        for sx in (-1, 1):
+            self.ell(x + sx * 70 * s, y - 48 * s, 40 * s, 46 * s, dark)  # folded legs
+            for k in (-22, 0, 22):
+                self.ell(x + sx * (70 * s) + k * s, y - 6 * s, 13 * s, 10 * s, dark)
+        self.ell(x, y - 80 * s, 76 * s, 78 * s, fur)
+        self.ell(x, y - 66 * s, 48 * s, 54 * s, shade((226, 244, 178), 1.0 if self.sky != "night" else 0.85))
+        hy = y - 165 * s
+        self.ell(x, hy, 88 * s, 58 * s, fur)
+        for sx in (-1, 1):
+            ex = x + sx * 46 * s
+            self.ell(ex, hy - 50 * s, 34 * s, 34 * s, fur)
+            self.ell(ex, hy - 52 * s, 25 * s, 25 * s, (255, 255, 250))
+            if mood == "sleepy":
+                self.arc(ex, hy - 54 * s, 18 * s, 14 * s, 20, 160, (50, 40, 50), 4 * s)
+            else:
+                rr = 15 if mood == "surprised" else 12
+                self.ell(ex, hy - 50 * s, rr * s, rr * s, (40, 34, 46))
+                self.ell(ex + 4 * s, hy - 55 * s, 4.5 * s, 4.5 * s, (255, 255, 255))
+        for sx in (-1, 1):
+            self.ell(x + sx * 62 * s, hy + 8 * s, 13 * s, 9 * s, (255, 160, 170))
+            self.ell(x + sx * 9 * s, hy - 8 * s, 3.5 * s, 3.5 * s, shade(fur, 0.55))
+        if mood == "surprised":
+            self.ell(x, hy + 22 * s, 12 * s, 15 * s, (120, 50, 60))
+        elif mood == "sad":
+            self.arc(x, hy + 34 * s, 34 * s, 18 * s, 200, 340, (46, 80, 40), 5 * s)
+        else:
+            self.arc(x, hy - 2 * s, 46 * s, 30 * s, 25, 155, (46, 80, 40), 5 * s)
+
+    def _duck(self, x, y, s, fur, belly, mood):
+        orange = (244, 158, 52) if self.sky != "night" else (200, 130, 60)
+        for sx in (-1, 1):
+            self.rect(x + (sx * 30 - 6) * s, y - 38 * s, x + (sx * 30 + 6) * s, y - 8 * s, orange)
+            self.ell(x + sx * 34 * s, y - 8 * s, 28 * s, 11 * s, orange)
+        self.poly([(x - 70 * s, y - 118 * s), (x - 118 * s, y - 138 * s), (x - 76 * s, y - 70 * s)], shade(fur, 0.93))
+        self.ell(x, y - 92 * s, 86 * s, 70 * s, fur)
+        for sx in (-1, 1):
+            self.ell(x + sx * 62 * s, y - 94 * s, 28 * s, 46 * s, shade(fur, 0.9))
+        hy = y - 196 * s
+        self.ell(x, hy, 62 * s, 60 * s, fur)
+        for k in (-14, 4):
+            self.ell(x + k * s, hy - 62 * s, 7 * s, 15 * s, fur)  # tuft
+        for sx in (-1, 1):
+            ex = x + sx * 26 * s
+            if mood == "sleepy":
+                self.arc(ex, hy - 14 * s, 13 * s, 11 * s, 20, 160, (50, 40, 50), 4 * s)
+            else:
+                rr = 13 if mood == "surprised" else 11
+                self.ell(ex, hy - 12 * s, rr * s, rr * s, (40, 34, 46))
+                self.ell(ex + 3 * s, hy - 16 * s, 4 * s, 4 * s, (255, 255, 255))
+            self.ell(x + sx * 44 * s, hy + 10 * s, 11 * s, 8 * s, (255, 170, 175))
+        if mood in ("surprised", "happy"):
+            self.ell(x, hy + 30 * s, 20 * s, 12 * s, shade(orange, 0.8))
+        self.ell(x, hy + 17 * s, 31 * s, 14 * s, orange)
+
+    def _cat(self, x, y, s, fur, belly, mood):
+        pink = (255, 180, 192)
+        self.arc(x + 70 * s, y - 62 * s, 54 * s, 56 * s, 300, 120, fur, 24 * s)  # curled tail
+        self.ell(x, y - 88 * s, 70 * s, 84 * s, fur)
+        self.ell(x, y - 74 * s, 40 * s, 56 * s, belly)
+        for sx in (-1, 1):
+            self.ell(x + sx * 32 * s, y - 12 * s, 26 * s, 15 * s, belly)
+        hy = y - 200 * s
+        for sx in (-1, 1):
+            self.poly([(x + sx * 70 * s, hy - 14 * s), (x + sx * 58 * s, hy - 88 * s), (x + sx * 16 * s, hy - 52 * s)], fur)
+            self.poly([(x + sx * 58 * s, hy - 30 * s), (x + sx * 53 * s, hy - 68 * s), (x + sx * 30 * s, hy - 48 * s)], pink)
+        self.ell(x, hy, 74 * s, 62 * s, fur)
+        self.face(x, hy - 6 * s, s * 0.95, mood, eye_dx=32, nose=(240, 120, 140))
+        for sx in (-1, 1):
+            for dy, tilt in ((14, -10), (28, 6)):
+                self.d.line([px(x + sx * 34 * s), px(hy + dy * s), px(x + sx * 100 * s), px(hy + (dy + tilt) * s)],
+                            fill=(250, 250, 250), width=max(1, int(px(2.5 * s))))
+
     # ---- output ----
     def save(self, path):
         self.img.convert("RGB").save(path, quality=95)
@@ -434,6 +546,8 @@ def build(spec, seed=1):
         sc.acorns()
     if "leaves" in things:
         sc.leaves()
+    if "pebbles" in things:
+        sc.pebbles()
     for kind, xf, mood, scale in spec.get("chars", []):
         sc.character(kind, xf * VW, 812, scale, mood)
     if "fireflies" in things:

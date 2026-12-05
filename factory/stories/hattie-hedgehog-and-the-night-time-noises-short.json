@@ -1,0 +1,120 @@
+{
+ "title": "Hattie and the Night-Time Noises",
+ "slug": "hattie-hedgehog-and-the-night-time-noises-short",
+ "yt_title": "Hattie Hedgehog and the Night-Time Noises | Bedtime Story #Shorts",
+ "lang": "en",
+ "format": "short",
+ "voice": "af_heart",
+ "speed": 0.95,
+ "end_line": "Sweet dreams, little one.",
+ "card_sub": "A bedtime story",
+ "end_title": "The End",
+ "description": "A very short bedtime story: what is making those noises? Hattie the hedgehog and Papa find out. #Shorts\n\nAn original story with illustrations and soft music. Narrated with a computer-generated voice.",
+ "tags": [
+  "shorts",
+  "bedtime story",
+  "sleepy story",
+  "kids story",
+  "story time",
+  "stories for kids",
+  "goodnight story"
+ ],
+ "scenes": [
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "house",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "hedgehog",
+      0.5,
+      "surprised",
+      1.1
+     ]
+    ]
+   },
+   "text": [
+    "Little Hattie Hedgehog was almost asleep.",
+    "Then she heard it. Scritch, scratch!"
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "trees",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "hedgehog",
+      0.435,
+      "surprised",
+      0.65
+     ],
+     [
+      "hedgehog",
+      0.565,
+      "happy",
+      0.85
+     ]
+    ]
+   },
+   "text": [
+    "\"Let us look together,\" said Papa.",
+    "It was only a branch, waving hello."
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "pines",
+     "flowers"
+    ],
+    "chars": [
+     [
+      "hedgehog",
+      0.435,
+      "surprised",
+      0.65
+     ],
+     [
+      "hedgehog",
+      0.565,
+      "happy",
+      0.85
+     ]
+    ]
+   },
+   "text": [
+    "Next came plip, plop, and a great big whoosh!",
+    "It was just the garden tap, and the wind."
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "fireflies",
+     "fence"
+    ],
+    "chars": [
+     [
+      "hedgehog",
+      0.5,
+      "sleepy",
+      1.1
+     ]
+    ]
+   },
+   "text": [
+    "Then... honk, shoo! It was Papa, snoring in his chair.",
+    "Hattie giggled, and fell fast asleep."
+   ]
+  }
+ ]
+}
