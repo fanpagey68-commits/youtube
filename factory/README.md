@@ -30,6 +30,8 @@ This is a different limit from the channel cap above, and phone verification is 
 stop uploading, no retry in that run, no other upload route, leave the queue as it is and report it.
 Midnight Pacific is 13:30 Asia/Calcutta in winter (12:30 during US daylight time), so a morning run in India falls late in Windsor's day.
 Uploads worked at about 22:05 Asia/Calcutta the same day. If morning runs keep getting this error, tell the owner and suggest about 14:00.
+It happened again on 2026-12-06 (07:44 Asia/Calcutta): the first upload was refused, and reading channel data (`get_data`) failed too with
+`The daily YouTube API quota of Windsor.ai is used up`. The owner was told and a run at about 14:00 was suggested (the schedule is theirs to change).
 
 ## Daily plan (one scheduled task, 07:43 Asia/Calcutta; the owner asked for mornings around 8 AM on 2026-12-05)
 
