@@ -36,6 +36,14 @@ Third morning in a row on 2026-12-07 (07:44 Asia/Calcutta = 18:14 Pacific the da
 "daily YouTube upload capacity is used up" message. Nothing was uploaded, the queue (18 videos) was left untouched and no new stories were made.
 Every run at 07:43 IST lands about 6 hours before Windsor's day resets (13:30 IST), so a run at about 14:00 IST is the practical fix.
 
+**Root cause found on 2026-12-08 (owner was live):** after the reset, the first upload worked and the next two were refused with
+`You reached the daily YouTube upload limit for this team: 1 upload a day. 0 uploads remain today. The count resets at midnight Pacific Time.`
+Windsor's connector account (`get_current_user`) is on the **Trial** plan (`is_paid: false`), and that plan allows **1 YouTube upload a day**
+(on 2026-12-03/04/05 the limit was evidently higher, e.g. 10 uploads, so it was tightened since). So until the owner upgrades the Windsor plan
+(`get_subscription_url` gives the link; only the owner can pay) a run can upload exactly one video, and only if it runs after 13:30 IST
+(midnight Pacific), otherwise the day's single upload was already used or the run is refused. With 1/day, 17 queued videos = 17 days: do not produce new stories while queued videos exist.
+Run order for a 1-upload day: take the first queue line, upload it, log it, and stop at the first "1 upload a day" error without retrying.
+
 ## Daily plan (one scheduled task, 07:43 Asia/Calcutta; the owner asked for mornings around 8 AM on 2026-12-05)
 
 Each run is a fresh cloud session: nothing from earlier sessions exists except this repo. Always set up (section 1) and `git pull` first.

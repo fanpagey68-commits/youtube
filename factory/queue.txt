@@ -1,5 +1,4 @@
 # variant-slug | story slug | lang | format | raw video url      (built videos waiting for upload; oldest first; remove a line after a successful upload and log it in titles.txt)
-tilly-turtle-and-the-journey-to-the-sea-short-mr | tilly-turtle-and-the-journey-to-the-sea | mr | short | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261203-d/videos/20261203/tilly-turtle-and-the-journey-to-the-sea-short-mr.mp4
 pip-and-the-sleepy-stars-short | pip-and-the-sleepy-stars | en | short | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261203-d/videos/20261203/pip-and-the-sleepy-stars-short.mp4
 pip-and-the-sleepy-stars-hi | pip-and-the-sleepy-stars | hi | long | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261203-d/videos/20261203/pip-and-the-sleepy-stars-hi.mp4
 pip-and-the-sleepy-stars-short-hi | pip-and-the-sleepy-stars | hi | short | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261203-d/videos/20261203/pip-and-the-sleepy-stars-short-hi.mp4
