@@ -32,6 +32,9 @@ Midnight Pacific is 13:30 Asia/Calcutta in winter (12:30 during US daylight time
 Uploads worked at about 22:05 Asia/Calcutta the same day. If morning runs keep getting this error, tell the owner and suggest about 14:00.
 It happened again on 2026-12-06 (07:44 Asia/Calcutta): the first upload was refused, and reading channel data (`get_data`) failed too with
 `The daily YouTube API quota of Windsor.ai is used up`. The owner was told and a run at about 14:00 was suggested (the schedule is theirs to change).
+Third morning in a row on 2026-12-07 (07:44 Asia/Calcutta = 18:14 Pacific the day before): the first upload was refused again with the same
+"daily YouTube upload capacity is used up" message. Nothing was uploaded, the queue (18 videos) was left untouched and no new stories were made.
+Every run at 07:43 IST lands about 6 hours before Windsor's day resets (13:30 IST), so a run at about 14:00 IST is the practical fix.
 
 ## Daily plan (one scheduled task, 07:43 Asia/Calcutta; the owner asked for mornings around 8 AM on 2026-12-05)
 
