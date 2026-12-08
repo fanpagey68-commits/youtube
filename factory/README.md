@@ -42,6 +42,9 @@ Windsor's connector account (`get_current_user`) is on the **Trial** plan (`is_p
 (on 2026-12-03/04/05 the limit was evidently higher, e.g. 10 uploads, so it was tightened since). So until the owner upgrades the Windsor plan
 (`get_subscription_url` gives the link; only the owner can pay) a run can upload exactly one video, and only if it runs after 13:30 IST
 (midnight Pacific), otherwise the day's single upload was already used or the run is refused. With 1/day, 17 queued videos = 17 days: do not produce new stories while queued videos exist.
+Fourth refused morning run on 2026-12-08 (07:44 Asia/Calcutta = 02:14 UTC = 18:14 Pacific on 7 Dec): the first upload (pip-and-the-sleepy-stars-short) was refused
+with the "1 upload a day. 0 uploads remain today" message. Nothing was uploaded, one attempt only, the queue (17 videos) is unchanged, no new stories were made.
+A run after 13:30 IST (08:00 UTC) is the only one that can use the next day's single upload.
 Run order for a 1-upload day: take the first queue line, upload it, log it, and stop at the first "1 upload a day" error without retrying.
 
 ## Daily plan (one scheduled task, 07:43 Asia/Calcutta; the owner asked for mornings around 8 AM on 2026-12-05)
