@@ -46,6 +46,9 @@ Fourth refused morning run on 2026-12-08 (07:44 Asia/Calcutta = 02:14 UTC = 18:1
 with the "1 upload a day. 0 uploads remain today" message. Nothing was uploaded, one attempt only, the queue (17 videos) is unchanged, no new stories were made.
 A run after 13:30 IST (08:00 UTC) is the only one that can use the next day's single upload.
 Run order for a 1-upload day: take the first queue line, upload it, log it, and stop at the first "1 upload a day" error without retrying.
+On 2026-12-09 (07:43 Asia/Calcutta = 02:13 UTC) the first upload worked (pip-and-the-sleepy-stars-short, id qKivXQoAaiA) and the second (pip-and-the-sleepy-stars-hi)
+was refused with the same "1 upload a day. 0 uploads remain today" message (it now also says "Paid plans allow up to 100 YouTube uploads a day"). One attempt, no retry.
+Queue now 16 videos, so no new stories were made. A morning run therefore can still get one upload through; it is not always refused.
 
 ## Daily plan (one scheduled task, 07:43 Asia/Calcutta; the owner asked for mornings around 8 AM on 2026-12-05)
 
