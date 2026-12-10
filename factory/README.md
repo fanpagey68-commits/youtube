@@ -49,6 +49,9 @@ Run order for a 1-upload day: take the first queue line, upload it, log it, and 
 On 2026-12-09 (07:43 Asia/Calcutta = 02:13 UTC) the first upload worked (pip-and-the-sleepy-stars-short, id qKivXQoAaiA) and the second (pip-and-the-sleepy-stars-hi)
 was refused with the same "1 upload a day. 0 uploads remain today" message (it now also says "Paid plans allow up to 100 YouTube uploads a day"). One attempt, no retry.
 Queue now 16 videos, so no new stories were made. A morning run therefore can still get one upload through; it is not always refused.
+On 2026-12-10 (07:44 Asia/Calcutta): one upload worked (pip-and-the-sleepy-stars-hi, id H9a3XqmHBYs), the second was refused with "1 upload a day"; no retry, 15 queued.
+So one daily 07:43 run does get one video through, because consecutive morning runs fall in different Pacific days (unless something else uploaded after 13:30 IST
+the day before). Changing the run time would not raise the number of uploads; only the Windsor plan changes that. This replaces the 14:00 suggestion above.
 
 ## Daily plan (one scheduled task, 07:43 Asia/Calcutta; the owner asked for mornings around 8 AM on 2026-12-05)
 
