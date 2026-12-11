@@ -53,6 +53,10 @@ On 2026-12-10 (07:44 Asia/Calcutta): one upload worked (pip-and-the-sleepy-stars
 So one daily 07:43 run does get one video through, because consecutive morning runs fall in different Pacific days (unless something else uploaded after 13:30 IST
 the day before). Changing the run time would not raise the number of uploads; only the Windsor plan changes that. This replaces the 14:00 suggestion above.
 
+On 2026-12-11 (07:44 Asia/Calcutta): one upload worked (pip-and-the-sleepy-stars-short-hi, id lDgVCYPsBKI), the second (pip-and-the-sleepy-stars-mr) was refused
+with "1 upload a day"; no retry, 14 queued, plan still Trial. Nothing was rendered, so packages and voice models were not set up. This session had no `add_repo` tool,
+which section 1 uses before the kokoro-onnx download: if a producing run (queue below 10, about 2026-12-16 at 1 upload a day) cannot get the models, tell the owner.
+
 ## Daily plan (one scheduled task, 07:43 Asia/Calcutta; the owner asked for mornings around 8 AM on 2026-12-05)
 
 Each run is a fresh cloud session: nothing from earlier sessions exists except this repo. Always set up (section 1) and `git pull` first.
