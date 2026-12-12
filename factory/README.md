@@ -57,6 +57,10 @@ On 2026-12-11 (07:44 Asia/Calcutta): one upload worked (pip-and-the-sleepy-stars
 with "1 upload a day"; no retry, 14 queued, plan still Trial. Nothing was rendered, so packages and voice models were not set up. This session had no `add_repo` tool,
 which section 1 uses before the kokoro-onnx download: if a producing run (queue below 10, about 2026-12-16 at 1 upload a day) cannot get the models, tell the owner.
 
+On 2026-12-12 (Saturday): one upload worked (pip-and-the-sleepy-stars-mr, id dwCCrsxEESI), the second (pip-and-the-sleepy-stars-short-mr) was refused with "1 upload a day"; no retry,
+13 queued, plan still Trial. The raw URLs on the stage-* branches still return 200. Nothing was rendered (queue >= 10), so packages and Kokoro models were not installed this run either;
+`/home/claude/youtube` was already cloned at session start and `add_repo` was again not available (the repo was reachable anyway). Producing runs resume at fewer than 10 queued (about 2026-12-16).
+
 ## Daily plan (one scheduled task, 07:43 Asia/Calcutta; the owner asked for mornings around 8 AM on 2026-12-05)
 
 Each run is a fresh cloud session: nothing from earlier sessions exists except this repo. Always set up (section 1) and `git pull` first.
