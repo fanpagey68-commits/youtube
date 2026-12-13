@@ -61,6 +61,10 @@ On 2026-12-12 (Saturday): one upload worked (pip-and-the-sleepy-stars-mr, id dwC
 13 queued, plan still Trial. The raw URLs on the stage-* branches still return 200. Nothing was rendered (queue >= 10), so packages and Kokoro models were not installed this run either;
 `/home/claude/youtube` was already cloned at session start and `add_repo` was again not available (the repo was reachable anyway). Producing runs resume at fewer than 10 queued (about 2026-12-16).
 
+On 2026-12-13 (Sunday): one upload worked (pip-and-the-sleepy-stars-short-mr, id yTVeGJlaaPM), the second (hattie-hedgehog-and-the-night-time-noises) was refused with "1 upload a day";
+no retry, 12 queued, plan still Trial. Nothing was rendered (queue >= 10), but section 1 was run as a dry check: pip packages install, both Kokoro model files download fine with curl
+(no `add_repo` needed here; `/home/claude/youtube` is already cloned at session start), and all 12 queued raw URLs on the stage-* branches return 200. A producing run is due at fewer than 10 queued (about 2026-12-15).
+
 ## Daily plan (one scheduled task, 07:43 Asia/Calcutta; the owner asked for mornings around 8 AM on 2026-12-05)
 
 Each run is a fresh cloud session: nothing from earlier sessions exists except this repo. Always set up (section 1) and `git pull` first.
