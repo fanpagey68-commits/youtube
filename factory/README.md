@@ -69,6 +69,8 @@ On 2026-12-14 (Monday): one upload worked (hattie-hedgehog-and-the-night-time-no
 "1 upload a day"; no retry, 11 queued, plan still Trial. Nothing was rendered (queue >= 10), so packages and Kokoro models were not installed; `/home/claude/youtube` was already cloned at session start
 and `add_repo` was again not available. The first queued raw URL returned 200. Expected: 2026-12-15 upload leaves 10 queued (no production); the 2026-12-16 run uploads one, leaves 9 and should produce 2 new stories.
 
+On 2026-12-15 (Tuesday, 07:43 Asia/Calcutta): one upload worked (hattie-hedgehog-and-the-night-time-noises-short, en Short, id nz6QHr78irQ), the second (hattie-hedgehog-and-the-night-time-noises-hi) was refused with "1 upload a day"; no retry, 10 queued, plan still Trial. Nothing was rendered (queue is not below 10), so packages and Kokoro models were not installed; `/home/claude/youtube` was already cloned at session start and `add_repo` was again not available. `upload_params.py` reads `/home/claude/factory/stories`, so `cp -r factory /home/claude/factory` is needed even on upload-only runs. Expected: the 2026-12-16 run uploads one, leaves 9 and should produce 2 new stories.
+
 ## Daily plan (one scheduled task, 07:43 Asia/Calcutta; the owner asked for mornings around 8 AM on 2026-12-05)
 
 Each run is a fresh cloud session: nothing from earlier sessions exists except this repo. Always set up (section 1) and `git pull` first.
