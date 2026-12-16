@@ -1,0 +1,127 @@
+{
+ "title": "Ruru and the First Snow",
+ "slug": "ruru-squirrel-and-the-first-snow-short",
+ "yt_title": "Ruru Squirrel and the First Snow | Bedtime Story #Shorts",
+ "lang": "en",
+ "format": "short",
+ "voice": "af_heart",
+ "speed": 0.95,
+ "end_line": "Sweet dreams, little one.",
+ "card_sub": "A bedtime story",
+ "end_title": "The End",
+ "description": "A very short bedtime story: can Ruru the squirrel keep a snowflake forever? #Shorts\n\nAn original story with illustrations and soft music. Narrated with a computer-generated voice.",
+ "tags": [
+  "shorts",
+  "bedtime story",
+  "winter story",
+  "kids story",
+  "story time",
+  "stories for kids",
+  "goodnight story"
+ ],
+ "scenes": [
+  {
+   "art": {
+    "sky": "winter",
+    "set": [
+     "trees",
+     "snowfall"
+    ],
+    "chars": [
+     [
+      "squirrel",
+      0.5,
+      "surprised",
+      1.1
+     ]
+    ],
+    "focus": 0.54
+   },
+   "text": [
+    "Little Ruru Squirrel saw something white float down.",
+    "It was her very first snow!"
+   ]
+  },
+  {
+   "art": {
+    "sky": "winter",
+    "set": [
+     "pines",
+     "snow",
+     "snowfall"
+    ],
+    "chars": [
+     [
+      "squirrel",
+      0.43,
+      "sad",
+      0.65
+     ],
+     [
+      "squirrel",
+      0.56,
+      "happy",
+      0.85
+     ]
+    ],
+    "focus": 0.532
+   },
+   "text": [
+    "\"I will keep one forever,\" said Ruru.",
+    "But every snowflake turned into water."
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "pines",
+     "snow",
+     "snowfall"
+    ],
+    "chars": [
+     [
+      "squirrel",
+      0.43,
+      "happy",
+      0.65
+     ],
+     [
+      "squirrel",
+      0.56,
+      "happy",
+      0.85
+     ]
+    ],
+    "focus": 0.532,
+    "stars": false
+   },
+   "text": [
+    "\"Some lovely things are not for keeping,\" said Mama.",
+    "\"They are for watching.\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "hollow"
+    ],
+    "chars": [
+     [
+      "squirrel",
+      0.5,
+      "sleepy",
+      1.1
+     ]
+    ],
+    "focus": 0.54,
+    "stars": false
+   },
+   "text": [
+    "\"I cannot keep the snow,\" yawned Ruru.",
+    "\"But I can remember it.\""
+   ]
+  }
+ ]
+}

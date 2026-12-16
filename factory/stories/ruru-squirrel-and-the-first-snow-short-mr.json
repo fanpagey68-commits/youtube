@@ -1,0 +1,126 @@
+{
+ "title": "रूरू आणि पहिला बर्फ",
+ "slug": "ruru-squirrel-and-the-first-snow-short-mr",
+ "yt_title": "रूरू खारुताई आणि पहिला बर्फ | झोपेची गोष्ट #Shorts",
+ "lang": "mr",
+ "format": "short",
+ "voice": "hf_alpha",
+ "speed": 0.95,
+ "end_line": "गोड स्वप्नं.",
+ "card_sub": "झोपेची गोष्ट",
+ "end_title": "समाप्त",
+ "description": "एक छोटीशी झोपेची गोष्ट: इवलीशी रूरू खारुताई बर्फ कायम जपून ठेवू शकेल का? #Shorts\n\nचित्रे आणि हलक्या संगीतासह एक मूळ गोष्ट. संगणकीय आवाजात सांगितलेली.",
+ "tags": [
+  "shorts",
+  "झोपेची गोष्ट",
+  "लहान मुलांची गोष्ट",
+  "मराठी गोष्ट",
+  "marathi goshti",
+  "bedtime story marathi",
+  "cartoon story"
+ ],
+ "scenes": [
+  {
+   "art": {
+    "sky": "winter",
+    "set": [
+     "trees",
+     "snowfall"
+    ],
+    "chars": [
+     [
+      "squirrel",
+      0.5,
+      "surprised",
+      1.1
+     ]
+    ],
+    "focus": 0.54
+   },
+   "text": [
+    "इवल्याशा रूरू खारुताईला काहीतरी पांढरं पडताना दिसलं.",
+    "तो तिचा पहिला बर्फ होता!"
+   ]
+  },
+  {
+   "art": {
+    "sky": "winter",
+    "set": [
+     "pines",
+     "snow",
+     "snowfall"
+    ],
+    "chars": [
+     [
+      "squirrel",
+      0.43,
+      "sad",
+      0.65
+     ],
+     [
+      "squirrel",
+      0.56,
+      "happy",
+      0.85
+     ]
+    ],
+    "focus": 0.532
+   },
+   "text": [
+    "“मी हा ठेवणार,” रूरू म्हणाली.",
+    "पण प्रत्येक कणाचं पाणी झालं."
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "pines",
+     "snow",
+     "snowfall"
+    ],
+    "chars": [
+     [
+      "squirrel",
+      0.43,
+      "happy",
+      0.65
+     ],
+     [
+      "squirrel",
+      0.56,
+      "happy",
+      0.85
+     ]
+    ],
+    "focus": 0.532,
+    "stars": false
+   },
+   "text": [
+    "आई म्हणाली, “काही गोष्टी फक्त पाहण्यासाठी असतात.”"
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "hollow"
+    ],
+    "chars": [
+     [
+      "squirrel",
+      0.5,
+      "sleepy",
+      1.1
+     ]
+    ],
+    "focus": 0.54,
+    "stars": false
+   },
+   "text": [
+    "“मी हे आठवणीत ठेवीन,” रूरू म्हणाली.",
+    "आणि ती झोपी गेली."
+   ]
+  }
+ ]
+}

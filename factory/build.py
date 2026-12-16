@@ -193,7 +193,7 @@ def render_scene(png, overlays, dur, motion_idx, out_path, crop_x=None):
 
 def focal_x(art_spec):
     xs = [c[1] for c in art_spec.get("chars", [])]
-    fx = (sum(xs) / len(xs) if xs else 0.5) * 2560
+    fx = art_spec.get("focus", sum(xs) / len(xs) if xs else 0.5) * 2560  # "focus" overrides for wide tails / kites
     return int(max(0, min(2560 - 810, fx - 405)))
 
 

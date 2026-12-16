@@ -1,0 +1,312 @@
+{
+ "title": "Ruru Squirrel and the First Snow",
+ "slug": "ruru-squirrel-and-the-first-snow",
+ "yt_title": "Ruru Squirrel and the First Snow | Bedtime Story for Kids",
+ "voice": "af_heart",
+ "speed": 0.87,
+ "end_line": "Sweet dreams, little one.",
+ "card_sub": "A bedtime story",
+ "description": "A gentle winter bedtime story for little ones. Ruru the squirrel sees snow for the very first time and tries to keep a snowflake forever, until Mama shows her a sweeter way to keep it.\n\nAn original story with illustrations, captions and soft lullaby music. Narrated with a computer-generated voice.\n\nGoodnight, little one. Sweet dreams.",
+ "tags": [
+  "bedtime story",
+  "bedtime story for kids",
+  "sleepy story",
+  "winter story",
+  "first snow story",
+  "stories for kids",
+  "goodnight story",
+  "cartoon story"
+ ],
+ "scenes": [
+  {
+   "art": {
+    "sky": "dusk",
+    "set": [
+     "trees",
+     "leaves"
+    ],
+    "chars": [
+     [
+      "squirrel",
+      0.37,
+      "happy",
+      0.85
+     ],
+     [
+      "squirrel",
+      0.62,
+      "happy",
+      1.12
+     ]
+    ]
+   },
+   "text": [
+    "Ruru was a little squirrel with a big, bushy tail.",
+    "She lived with her mama in a snug hollow, inside an old oak tree.",
+    "All autumn, they had hidden nuts and made their beds soft.",
+    "Then one winter evening, something small and white floated down, and landed right on her nose."
+   ]
+  },
+  {
+   "art": {
+    "sky": "winter",
+    "set": [
+     "trees",
+     "leaves",
+     "snowfall"
+    ],
+    "chars": [
+     [
+      "squirrel",
+      0.36,
+      "surprised",
+      0.85
+     ],
+     [
+      "squirrel",
+      0.63,
+      "happy",
+      1.12
+     ]
+    ]
+   },
+   "text": [
+    "\"Oh!\" said Ruru. \"It is cold! Mama, look! The sky is falling down in tiny pieces!\"",
+    "Mama laughed a soft, warm laugh.",
+    "\"The sky is just fine,\" she said. \"That is snow. Your very first snow.\"",
+    "Ruru watched the white flakes drifting down, one after another."
+   ]
+  },
+  {
+   "art": {
+    "sky": "winter",
+    "set": [
+     "pines",
+     "snow",
+     "snowfall"
+    ],
+    "chars": [
+     [
+      "squirrel",
+      0.46,
+      "happy",
+      1.15
+     ]
+    ]
+   },
+   "text": [
+    "Ruru thought it was the most beautiful thing she had ever seen.",
+    "\"I am going to keep one forever,\" she said.",
+    "She held out her paw, and a snowflake settled on it, as light as a wish.",
+    "But when she looked closer, there was only a tiny drop of water."
+   ]
+  },
+  {
+   "art": {
+    "sky": "winter",
+    "set": [
+     "pines",
+     "trees",
+     "snow",
+     "snowfall"
+    ],
+    "chars": [
+     [
+      "squirrel",
+      0.36,
+      "sad",
+      0.85
+     ],
+     [
+      "squirrel",
+      0.63,
+      "happy",
+      1.12
+     ]
+    ]
+   },
+   "text": [
+    "So she tried again. She put one snowflake in an acorn cup. She tucked another one under a leaf.",
+    "She even held her breath, and hid one in the curl of her tail.",
+    "Every single one melted away.",
+    "Ruru's whiskers drooped. \"Why won't they stay, Mama?\" she asked."
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "pines",
+     "snow",
+     "snowfall"
+    ],
+    "chars": [
+     [
+      "squirrel",
+      0.37,
+      "happy",
+      0.85
+     ],
+     [
+      "squirrel",
+      0.61,
+      "happy",
+      1.12
+     ]
+    ],
+    "stars": false
+   },
+   "text": [
+    "Mama wrapped her big, warm tail around Ruru, just like a blanket.",
+    "\"Some lovely things are not for keeping,\" she said softly. \"They are for watching, while they are here.\"",
+    "So they sat very still, side by side, and watched.",
+    "One snowflake, spinning. Two snowflakes, dancing. Three snowflakes, settling down to rest."
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "hollow"
+    ],
+    "chars": [
+     [
+      "squirrel",
+      0.34,
+      "sleepy",
+      0.9
+     ],
+     [
+      "squirrel",
+      0.55,
+      "sleepy",
+      1.12
+     ]
+    ],
+    "stars": false
+   },
+   "text": [
+    "When Ruru's eyes grew heavy, Mama carried her home into the hollow.",
+    "Ruru curled up in her bed of dry leaves. Through the little round window, the snow was still falling.",
+    "\"I cannot keep the snow,\" she yawned. \"But I can remember it.\"",
+    "And she did. She remembered it all the way into her dreams, soft, and white, and quiet."
+   ]
+  }
+ ],
+ "short": {
+  "title": "Ruru and the First Snow",
+  "yt_title": "Ruru Squirrel and the First Snow | Bedtime Story #Shorts",
+  "end_line": "Sweet dreams, little one.",
+  "card_sub": "A bedtime story",
+  "end_title": "The End",
+  "description": "A very short bedtime story: can Ruru the squirrel keep a snowflake forever? #Shorts\n\nAn original story with illustrations and soft music. Narrated with a computer-generated voice.",
+  "tags": [
+   "shorts",
+   "bedtime story",
+   "winter story",
+   "kids story",
+   "story time",
+   "stories for kids",
+   "goodnight story"
+  ],
+  "art": [
+   {
+    "sky": "winter",
+    "set": [
+     "trees",
+     "snowfall"
+    ],
+    "chars": [
+     [
+      "squirrel",
+      0.5,
+      "surprised",
+      1.1
+     ]
+    ],
+    "focus": 0.54
+   },
+   {
+    "sky": "winter",
+    "set": [
+     "pines",
+     "snow",
+     "snowfall"
+    ],
+    "chars": [
+     [
+      "squirrel",
+      0.43,
+      "sad",
+      0.65
+     ],
+     [
+      "squirrel",
+      0.56,
+      "happy",
+      0.85
+     ]
+    ],
+    "focus": 0.532
+   },
+   {
+    "sky": "night",
+    "set": [
+     "pines",
+     "snow",
+     "snowfall"
+    ],
+    "chars": [
+     [
+      "squirrel",
+      0.43,
+      "happy",
+      0.65
+     ],
+     [
+      "squirrel",
+      0.56,
+      "happy",
+      0.85
+     ]
+    ],
+    "focus": 0.532,
+    "stars": false
+   },
+   {
+    "sky": "night",
+    "set": [
+     "hollow"
+    ],
+    "chars": [
+     [
+      "squirrel",
+      0.5,
+      "sleepy",
+      1.1
+     ]
+    ],
+    "focus": 0.54,
+    "stars": false
+   }
+  ],
+  "texts": [
+   [
+    "Little Ruru Squirrel saw something white float down.",
+    "It was her very first snow!"
+   ],
+   [
+    "\"I will keep one forever,\" said Ruru.",
+    "But every snowflake turned into water."
+   ],
+   [
+    "\"Some lovely things are not for keeping,\" said Mama.",
+    "\"They are for watching.\""
+   ],
+   [
+    "\"I cannot keep the snow,\" yawned Ruru.",
+    "\"But I can remember it.\""
+   ]
+  ]
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "title": "Gopi and the Runaway Kite",
+ "slug": "gopi-the-goat-and-the-runaway-kite-short",
+ "yt_title": "Gopi the Goat and the Runaway Kite | Kids Adventure #Shorts",
+ "lang": "en",
+ "format": "short",
+ "voice": "af_heart",
+ "speed": 0.95,
+ "end_line": "Happy flying!",
+ "card_sub": "An adventure story",
+ "end_title": "The End",
+ "description": "A very short kite adventure: where did Gopi's red kite go, and who took its yellow bows? #Shorts\n\nAn original story with illustrations and soft music. Narrated with a computer-generated voice.",
+ "tags": [
+  "shorts",
+  "adventure story",
+  "kite story",
+  "kids story",
+  "story time",
+  "stories for kids",
+  "cartoon story"
+ ],
+ "scenes": [
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "clouds",
+     "flowers",
+     "wind"
+    ],
+    "chars": [
+     [
+      "goat",
+      0.5,
+      "surprised",
+      1.1
+     ]
+    ],
+    "kite": {
+     "x": 0.605,
+     "y": 318,
+     "s": 0.6,
+     "tail": "bows",
+     "tilt": 30
+    },
+    "focus": 0.522
+   },
+   "text": [
+    "Gopi the goat was flying her red kite.",
+    "Whoosh! The wind carried it away!"
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "trees",
+     "stream"
+    ],
+    "chars": [
+     [
+      "goat",
+      0.43,
+      "happy",
+      0.8
+     ],
+     [
+      "monkey",
+      0.572,
+      "happy",
+      0.8
+     ]
+    ],
+    "stones": [
+     0.29,
+     0.43,
+     0.572,
+     0.71
+    ],
+    "bows": [
+     [
+      0.5,
+      852,
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "She and Chiku followed the yellow bows.",
+    "Hop, hop, across the stream!"
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "flowers"
+    ],
+    "chars": [
+     [
+      "monkey",
+      0.425,
+      "surprised",
+      0.68,
+      606
+     ],
+     [
+      "sparrow",
+      0.565,
+      "sad",
+      0.8,
+      606
+     ]
+    ],
+    "bigtree": {
+     "x": 0.63,
+     "branch_y": 600
+    },
+    "nest": [
+     0.565,
+     596,
+     0.8
+    ]
+   },
+   "text": [
+    "Tara the sparrow was tying the bows around her nest.",
+    "Her eggs were inside."
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "clouds",
+     "flowers",
+     "wind"
+    ],
+    "chars": [
+     [
+      "goat",
+      0.5,
+      "happy",
+      1.1
+     ]
+    ],
+    "kite": {
+     "x": 0.605,
+     "y": 312,
+     "s": 0.6,
+     "tail": "grass",
+     "string": [
+      0.548,
+      712
+     ],
+     "tilt": 24
+    },
+    "focus": 0.522
+   },
+   "text": [
+    "\"Keep them,\" said Gopi.",
+    "They made a grass tail, and up flew the kite!"
+   ]
+  }
+ ]
+}

@@ -71,6 +71,10 @@ and `add_repo` was again not available. The first queued raw URL returned 200. E
 
 On 2026-12-15 (Tuesday, 07:43 Asia/Calcutta): one upload worked (hattie-hedgehog-and-the-night-time-noises-short, en Short, id nz6QHr78irQ), the second (hattie-hedgehog-and-the-night-time-noises-hi) was refused with "1 upload a day"; no retry, 10 queued, plan still Trial. Nothing was rendered (queue is not below 10), so packages and Kokoro models were not installed; `/home/claude/youtube` was already cloned at session start and `add_repo` was again not available. `upload_params.py` reads `/home/claude/factory/stories`, so `cp -r factory /home/claude/factory` is needed even on upload-only runs. Expected: the 2026-12-16 run uploads one, leaves 9 and should produce 2 new stories.
 
+On 2026-12-16 (Wednesday, 07:43 Asia/Calcutta): one upload worked (hattie-hedgehog-and-the-night-time-noises-hi, id 9Fl2KhsHVLA), the second (hattie-hedgehog-and-the-night-time-noises-short-hi) was refused with "1 upload a day"; no retry, 9 queued, plan still Trial. The queue was below 10, so two stories were produced
+(ruru-squirrel-and-the-first-snow, gopi-the-goat-and-the-runaway-kite; 12 videos on branch stage-20261216-0830), leaving 21 queued. Section 1 worked without `add_repo` (packages and both Kokoro files). Rendering 12 videos took about 40 minutes.
+Expected: one upload a day, so the queue is next below 10 around 2026-12-28.
+
 ## Daily plan (one scheduled task, 07:43 Asia/Calcutta; the owner asked for mornings around 8 AM on 2026-12-05)
 
 Each run is a fresh cloud session: nothing from earlier sessions exists except this repo. Always set up (section 1) and `git pull` first.
@@ -131,6 +135,10 @@ curl -sSL --fail -o kokoro-v1.0.int8.onnx https://github.com/thewh1teagle/kokoro
 * `sky`: day, dusk, dawn, night, rainy. `night` + `"stars": false` = dark starless sky.
 * `set` props: clouds, pines, trees, house, fence, pond, path, mushrooms, flowers, puddles, acorns, leaves, autumn, sea, rainbow, fireflies, rain, pebbles.
 * `chars`: `[kind, x_fraction, mood, scale]`; kinds bunny, bear, owl, fox, mouse, turtle, hedgehog, frog, duck, cat; moods happy, sleepy, surprised, sad. Max 3 per scene (long format), spaced >= 0.22 apart.
+* Added 2026-12-16 (see the two new stories for examples). Kinds: squirrel, goat, monkey, sparrow. Sky `winter`. `set`: snow (snowy ground and tree caps),
+  snowfall, hollow (indoor tree-hollow bedroom), stream, wind. Extra art keys: `kite` {x, y, s, tail "bows"/"grass"/"none", string [x, y], tilt},
+  `bows` [[x, y, s]], `nest` [x, y, s], `bigtree` {x, branch_y}, `stones` [x], `focus` (moves the Shorts crop, for wide tails or kites).
+  A 5th value in a `chars` entry sets its ground height (e.g. 606 to sit on the bigtree branch).
 * English voice af_heart (alternatives af_bella, bf_emma). `speed` 0.85-0.9 bedtime, 0.92 adventures.
 * Bedtime stories: 5-6 scenes, 250-330 words. Adventures/mysteries: 6-7 scenes, 400-550 words.
 * Every story must be **original** (no existing books, shows, songs, characters), gentle and kind, with a small lesson or cozy ending.

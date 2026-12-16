@@ -1,0 +1,126 @@
+{
+ "title": "रूरू और पहली बर्फ़",
+ "slug": "ruru-squirrel-and-the-first-snow-short-hi",
+ "yt_title": "रूरू गिलहरी और पहली बर्फ़ | सोने की कहानी #Shorts",
+ "lang": "hi",
+ "format": "short",
+ "voice": "hf_alpha",
+ "speed": 0.95,
+ "end_line": "मीठे सपने।",
+ "card_sub": "सोने की कहानी",
+ "end_title": "समाप्त",
+ "description": "एक छोटी सी सोने की कहानी: क्या नन्ही गिलहरी रूरू बर्फ़ को हमेशा के लिए रख पाएगी? #Shorts\n\nचित्रों और हल्के संगीत के साथ एक मौलिक कहानी। कंप्यूटर-जनित आवाज़ में सुनाई गई।",
+ "tags": [
+  "shorts",
+  "सोने की कहानी",
+  "बच्चों की कहानी",
+  "हिंदी कहानी",
+  "hindi kahani",
+  "bedtime story hindi",
+  "cartoon story"
+ ],
+ "scenes": [
+  {
+   "art": {
+    "sky": "winter",
+    "set": [
+     "trees",
+     "snowfall"
+    ],
+    "chars": [
+     [
+      "squirrel",
+      0.5,
+      "surprised",
+      1.1
+     ]
+    ],
+    "focus": 0.54
+   },
+   "text": [
+    "नन्ही गिलहरी रूरू ने कुछ सफ़ेद गिरते देखा।",
+    "वह उसकी पहली बर्फ़ थी!"
+   ]
+  },
+  {
+   "art": {
+    "sky": "winter",
+    "set": [
+     "pines",
+     "snow",
+     "snowfall"
+    ],
+    "chars": [
+     [
+      "squirrel",
+      0.43,
+      "sad",
+      0.65
+     ],
+     [
+      "squirrel",
+      0.56,
+      "happy",
+      0.85
+     ]
+    ],
+    "focus": 0.532
+   },
+   "text": [
+    "“मैं इसे रखूँगी,” रूरू बोली।",
+    "पर हर फाहा पानी बन गया।"
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "pines",
+     "snow",
+     "snowfall"
+    ],
+    "chars": [
+     [
+      "squirrel",
+      0.43,
+      "happy",
+      0.65
+     ],
+     [
+      "squirrel",
+      0.56,
+      "happy",
+      0.85
+     ]
+    ],
+    "focus": 0.532,
+    "stars": false
+   },
+   "text": [
+    "माँ बोलीं, “कुछ चीज़ें बस निहारने के लिए होती हैं।”"
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "hollow"
+    ],
+    "chars": [
+     [
+      "squirrel",
+      0.5,
+      "sleepy",
+      1.1
+     ]
+    ],
+    "focus": 0.54,
+    "stars": false
+   },
+   "text": [
+    "“मैं इसे याद रखूँगी,” रूरू ने कहा।",
+    "और वह सो गई।"
+   ]
+  }
+ ]
+}

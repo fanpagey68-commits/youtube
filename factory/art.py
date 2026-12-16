@@ -17,8 +17,14 @@ SKIES = {
     "night": [(18, 24, 64), (66, 62, 130)],
     "dawn":  [(255, 196, 170), (255, 236, 200)],
     "rainy": [(140, 152, 170), (196, 206, 218)],
+    "winter": [(166, 178, 214), (234, 228, 244)],
+}
+SNOW_HILLS = {
+    "night": [(140, 160, 200), (168, 188, 222), (196, 212, 238)],
+    "winter": [(206, 220, 240), (226, 236, 249), (242, 246, 253)],
 }
 HILLS = {
+    "winter": [(206, 220, 240), (226, 236, 249), (242, 246, 253)],
     "day":   [(138, 200, 120), (104, 176, 100), (78, 150, 84)],
     "dusk":  [(150, 150, 110), (116, 128, 96), (84, 104, 84)],
     "night": [(40, 78, 96), (32, 62, 84), (26, 48, 72)],
@@ -29,6 +35,7 @@ FUR = {
     "bunny": (245, 238, 232), "bear": (176, 120, 78), "owl": (166, 132, 98),
     "fox": (236, 126, 52), "mouse": (190, 190, 200), "turtle": (110, 180, 110),
     "hedgehog": (160, 116, 82), "frog": (116, 196, 92), "duck": (252, 250, 238), "cat": (160, 164, 178),
+    "squirrel": (206, 116, 60), "goat": (240, 230, 208), "monkey": (146, 96, 62), "sparrow": (168, 122, 86),
 }
 
 
@@ -40,6 +47,7 @@ class Scene:
     def __init__(self, sky="day", seed=1):
         self.sky = sky
         self.autumn = False
+        self.snow = False
         self.rnd = random.Random(seed)
         self.img = Image.new("RGBA", (W, H))
         self.d = ImageDraw.Draw(self.img)
@@ -110,7 +118,7 @@ class Scene:
 
     # ---- landscape ----
     def hills(self, horizon=520):
-        cols = HILLS[self.sky]
+        cols = SNOW_HILLS.get(self.sky, SNOW_HILLS["winter"]) if self.snow else HILLS[self.sky]
         for i, col in enumerate(cols):
             base = horizon + i * 70
             amp = 60 - i * 12
@@ -121,7 +129,7 @@ class Scene:
             pts.append((VW, VH))
             self.poly(pts, col)
         # foreground meadow
-        self.rect(0, 770, VW, VH, shade(cols[2], 0.92))
+        self.rect(0, 770, VW, VH, shade(cols[2], 0.97 if self.snow else 0.92))
 
     def tree(self, x, y, s=1.0, kind="round"):
         night = self.sky == "night"
@@ -135,12 +143,19 @@ class Scene:
             for i, (w, hh) in enumerate([(130, 120), (105, 110), (78, 100)]):
                 by = y - 60 * s - i * 70 * s
                 self.poly([(x - w * s, by), (x + w * s, by), (x, by - hh * s)], shade(leaf, 0.9 + i * 0.07))
+                if self.snow:
+                    k = 0.42
+                    self.poly([(x - w * k * s, by - hh * (1 - k) * s), (x + w * k * s, by - hh * (1 - k) * s), (x, by - hh * s)],
+                              (244, 248, 255))
         else:
             self.rect(x - 22 * s, y - 150 * s, x + 22 * s, y, trunk, r=10 * s)
             self.ell(x, y - 230 * s, 120 * s, 105 * s, leaf)
             self.ell(x - 70 * s, y - 180 * s, 75 * s, 65 * s, leaf)
             self.ell(x + 75 * s, y - 185 * s, 78 * s, 66 * s, leaf)
             self.ell(x - 25 * s, y - 260 * s, 55 * s, 45 * s, leaf2)
+            if self.snow:
+                for dx, dy, rx, ry in [(-5, -318, 74, 22), (-72, -238, 46, 16), (74, -243, 50, 17)]:
+                    self.ell(x + dx * s, y + dy * s, rx * s, ry * s, (244, 248, 255))
 
     def flowers(self, n=18, y0=790, y1=880):
         pal = [(255, 120, 160), (255, 210, 90), (200, 150, 255), (255, 255, 255), (255, 150, 90)]
@@ -490,6 +505,246 @@ class Scene:
                 self.d.line([px(x + sx * 34 * s), px(hy + dy * s), px(x + sx * 100 * s), px(hy + (dy + tilt) * s)],
                             fill=(250, 250, 250), width=max(1, int(px(2.5 * s))))
 
+    # ---- extra props (winter, kite adventure) ----
+    def snowfall(self, n=150):
+        layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ld = ImageDraw.Draw(layer)
+        for i in range(n):
+            x, y = self.rnd.uniform(0, VW), self.rnd.uniform(0, VH)
+            r = self.rnd.choice([3, 4, 4, 5, 6])
+            ld.ellipse([px(x - r), px(y - r), px(x + r), px(y + r)], fill=(255, 255, 255, 225))
+        for i in range(14):  # a few larger six-armed flakes
+            x, y = self.rnd.uniform(60, VW - 60), self.rnd.uniform(200, 760)
+            r = self.rnd.uniform(11, 17)
+            for k in range(3):
+                a = k * math.pi / 3
+                ld.line([px(x - r * math.cos(a)), px(y - r * math.sin(a)), px(x + r * math.cos(a)), px(y + r * math.sin(a))],
+                        fill=(255, 255, 255, 240), width=int(px(3)))
+        self.img.alpha_composite(layer)
+        self.d = ImageDraw.Draw(self.img)
+
+    def wind(self):
+        for x, y, ln in [(120, 300, 260), (520, 390, 200), (980, 250, 240), (1300, 450, 190), (330, 520, 170)]:
+            pts = [(x + i * ln / 30, y + math.sin(i / 30 * math.pi * 2) * 16) for i in range(31)]
+            self.d.line([(px(a), px(b)) for a, b in pts], fill=(255, 255, 255), width=int(px(5)), joint="curve")
+            self.arc(x + ln, y - 18, 20, 18, 270, 90, (255, 255, 255), 5)
+
+    def hollow(self):
+        """inside of a tree hollow: wooden walls, round window onto a snowy night, leaf bed"""
+        self.rect(0, 0, VW, VH, (122, 82, 54))
+        for i in range(17):
+            x = i * 100 + self.rnd.uniform(-20, 20)
+            pts = [(x + math.sin(y / 130 + i) * 18, y) for y in range(0, 940, 40)]
+            self.d.line([(px(a), px(b)) for a, b in pts], fill=(104, 68, 44), width=int(px(9)), joint="curve")
+        self.ell(800, 640, 640, 560, (158, 110, 74))
+        self.ell(800, 680, 540, 470, (174, 124, 84))
+        # round window
+        wx, wy, wr = 1120, 420, 138
+        self.ell(wx, wy, wr + 24, wr + 24, (92, 58, 38))
+        self.ell(wx, wy, wr, wr, (38, 48, 98))
+        self.ell(wx + 48, wy - 52, 30, 30, (255, 246, 208))
+        for _ in range(34):
+            a, rr = self.rnd.uniform(0, 6.28), math.sqrt(self.rnd.random()) * (wr - 8)
+            r = self.rnd.choice([3, 4, 5])
+            self.ell(wx + math.cos(a) * rr, wy + math.sin(a) * rr, r, r, (255, 255, 255))
+        self.ell(wx, wy + wr - 8, wr * 0.72, 22, (236, 242, 252))
+        # little shelf with acorns
+        self.rect(330, 470, 600, 492, (92, 58, 38), r=8)
+        for ax in (370, 430, 490, 550):
+            self.ell(ax, 452, 17, 21, (196, 138, 80))
+            self.ell(ax, 434, 20, 13, (104, 72, 48))
+        # floor and leaf bed
+        self.rect(0, 800, VW, VH, (98, 64, 42))
+        self.ell(800, 830, 520, 62, (148, 96, 52))
+        cols = [(222, 140, 60), (236, 176, 72), (196, 96, 52), (172, 130, 60)]
+        for _ in range(170):
+            x, y = self.rnd.uniform(330, 1270), self.rnd.uniform(796, 868)
+            self.ell(x, y, 24, 10, self.rnd.choice(cols))
+
+    def stream(self):
+        water = (92, 164, 214) if self.sky != "night" else (40, 76, 136)
+        top = [(x, 752 + math.sin(x / 170) * 14) for x in range(0, VW + 40, 40)]
+        bot = [(x, 878 + math.sin(x / 210 + 2) * 12) for x in range(VW, -40, -40)]
+        self.poly(top + bot, water)
+        for _ in range(34):
+            x, y = self.rnd.uniform(0, VW), self.rnd.uniform(775, 865)
+            self.arc(x, y, 30, 8, 200, 340, (232, 247, 255), 3)
+
+    def stone(self, x, y=818, rx=112):
+        self.ell(x, y + 12, rx, 30, (104, 108, 118))
+        self.ell(x, y, rx, 28, (164, 168, 178))
+        self.ell(x - rx * 0.3, y - 8, rx * 0.35, 8, (196, 200, 208))
+
+    def bigtree(self, x=1120, branch_y=600):
+        """large climbing tree with one long branch reaching left"""
+        trunk, dark = (122, 86, 58), (100, 68, 46)
+        leaf = (76, 150, 82)
+        self.poly([(x - 75, 870), (x + 85, 870), (x + 50, 250), (x - 45, 250)], trunk)
+        self.d.line([px(x + 10), px(840), px(x - 6), px(330)], fill=dark, width=int(px(10)))
+        for dx, dy, rx, ry in [(0, 230, 270, 160), (-250, 300, 190, 120), (240, 300, 190, 130), (-90, 150, 190, 110),
+                               (130, 150, 180, 110), (-420, 330, 120, 85)]:
+            self.ell(x + dx, dy, rx, ry, leaf)
+        for dx, dy, rx, ry in [(-60, 180, 110, 62), (170, 240, 100, 58), (-280, 270, 90, 50)]:
+            self.ell(x + dx, dy, rx, ry, shade(leaf, 1.14))
+        self.poly([(x - 30, branch_y - 6), (x - 560, branch_y + 2), (x - 560, branch_y + 26), (x - 30, branch_y + 58)], trunk)
+        self.ell(x - 560, branch_y + 14, 12, 12, trunk)
+        for dx in (-556, -590):
+            self.ell(x + dx, branch_y - 4, 36, 18, leaf)
+            self.ell(x + dx + 16, branch_y + 34, 30, 15, shade(leaf, 1.14))
+
+    def bow(self, x, y, s=1.0):
+        col, dk = (255, 210, 44), (214, 160, 20)
+        for sx in (-1, 1):
+            self.poly([(x, y), (x + sx * 38 * s, y - 22 * s), (x + sx * 34 * s, y + 18 * s)], col)
+            self.poly([(x, y), (x + sx * 8 * s, y + 6 * s), (x + sx * 24 * s, y + 42 * s), (x + sx * 10 * s, y + 40 * s)], dk)
+        self.ell(x, y, 10 * s, 11 * s, dk)
+
+    def kite(self, x, y, s=1.0, tail="bows", string=None, tilt=18):
+        a = math.radians(tilt)
+
+        def rot(dx, dy):
+            return (x + (dx * math.cos(a) - dy * math.sin(a)) * s, y + (dx * math.sin(a) + dy * math.cos(a)) * s)
+
+        top, right, bot, left, mid = rot(0, -105), rot(78, -22), rot(0, 108), rot(-78, -22), rot(0, -22)
+        if string:
+            sx, sy = string
+            pts = []
+            for i in range(31):
+                t = i / 30
+                pts.append((mid[0] + (sx - mid[0]) * t, mid[1] + (sy - mid[1]) * t + math.sin(t * math.pi) * 55))
+            self.d.line([(px(a_), px(b_)) for a_, b_ in pts], fill=(90, 66, 60), width=int(px(3)), joint="curve")
+        if tail in ("bows", "grass"):
+            pts = []
+            for i in range(41):
+                t = i / 40
+                pts.append(rot(math.sin(t * math.pi * 3) * 30 - t * 60, 108 + t * 190))
+            if tail == "bows":
+                self.d.line([(px(a_), px(b_)) for a_, b_ in pts], fill=(90, 66, 60), width=int(px(4 * s)), joint="curve")
+                for i in (10, 22, 34):
+                    self.bow(pts[i][0], pts[i][1], 0.72 * s)
+            else:
+                for off, col in ((-6, (188, 176, 84)), (5, (132, 164, 70))):
+                    self.d.line([(px(a_ + off * s * math.sin(k * 0.9)), px(b_)) for k, (a_, b_) in enumerate(pts)],
+                                fill=col, width=int(px(9 * s)), joint="curve")
+                for k in (-16, 0, 16):
+                    self.d.line([px(pts[-1][0]), px(pts[-1][1]), px(pts[-1][0] + k * s), px(pts[-1][1] + 36 * s)],
+                                fill=(188, 176, 84), width=int(px(6 * s)))
+        self.poly([top, right, mid], (232, 66, 62))
+        self.poly([top, mid, left], (204, 46, 52))
+        self.poly([left, mid, bot], (232, 66, 62))
+        self.poly([mid, right, bot], (204, 46, 52))
+        for p0, p1 in ((top, bot), (left, right)):
+            self.d.line([px(p0[0]), px(p0[1]), px(p1[0]), px(p1[1])], fill=(120, 40, 36), width=int(px(5 * s)))
+
+    def nest(self, x, y, s=1.0, bows=True, eggs=True):
+        if eggs:
+            for dx in (-78, -46, 72):
+                self.ell(x + dx * s, y - 30 * s, 19 * s, 25 * s, (214, 236, 244))
+                for ex, ey in ((-6, -8), (7, 2), (-2, 10)):
+                    self.ell(x + (dx + ex) * s, y + (ey - 30) * s, 3 * s, 3 * s, (120, 110, 120))
+        self.d.chord([px(x - 112 * s), px(y - 66 * s), px(x + 112 * s), px(y + 44 * s)], 0, 180, fill=(150, 106, 62))
+        for _ in range(46):
+            a, b = self.rnd.uniform(-102, 102), self.rnd.uniform(-14, 30)
+            half = 30 * s
+            tilt = self.rnd.uniform(-9, 9) * s
+            self.d.line([px(x + a * s - half), px(y + b * s - tilt), px(x + a * s + half), px(y + b * s + tilt)],
+                        fill=self.rnd.choice([(122, 82, 48), (184, 140, 84), (104, 70, 42)]), width=int(px(4 * s)))
+        if bows:
+            self.bow(x - 80 * s, y + 4 * s, 0.6 * s)
+            self.bow(x + 82 * s, y + 2 * s, 0.6 * s)
+
+    # ---- extra characters ----
+    def _squirrel(self, x, y, s, fur, belly, mood):
+        light = shade(fur, 1.22)
+        for dx, dy, r in [(62, -40, 38), (104, -74, 52), (122, -134, 60), (112, -200, 62), (86, -252, 52), (52, -270, 36)]:
+            self.ell(x + dx * s, y + dy * s, r * s, r * s, fur)
+        for dx, dy, r in [(108, -110, 26), (114, -172, 30), (98, -226, 28), (70, -254, 20)]:
+            self.ell(x + dx * s, y + dy * s, r * s, r * s, light)
+        self.ell(x, y - 82 * s, 64 * s, 76 * s, fur)
+        self.ell(x, y - 70 * s, 40 * s, 54 * s, belly)
+        for sx in (-1, 1):
+            self.ell(x + sx * 34 * s, y - 12 * s, 30 * s, 15 * s, shade(fur, 0.88))
+            self.ell(x + sx * 24 * s, y - 92 * s, 17 * s, 21 * s, shade(fur, 0.92))
+        hy = y - 186 * s
+        for sx in (-1, 1):
+            self.poly([(x + sx * 62 * s, hy - 22 * s), (x + sx * 50 * s, hy - 92 * s), (x + sx * 20 * s, hy - 50 * s)], fur)
+            self.ell(x + sx * 43 * s, hy - 56 * s, 9 * s, 18 * s, (255, 190, 180))
+            self.ell(x + sx * 50 * s, hy - 92 * s, 7 * s, 11 * s, shade(fur, 0.7))
+        self.ell(x, hy, 68 * s, 60 * s, fur)
+        for sx in (-1, 1):
+            self.ell(x + sx * 22 * s, hy + 26 * s, 28 * s, 22 * s, belly)
+        self.face(x, hy - 6 * s, s * 0.92, mood, eye_dx=30, nose=(120, 62, 52))
+        if mood == "happy":
+            self.rect(x - 8 * s, hy + 34 * s, x - 1 * s, hy + 45 * s, (255, 255, 255))
+            self.rect(x + 1 * s, hy + 34 * s, x + 8 * s, hy + 45 * s, (255, 255, 255))
+
+    def _goat(self, x, y, s, fur, belly, mood):
+        horn, hoof, patch = (156, 134, 112), (92, 68, 56), (190, 140, 100)
+        for sx in (-1, 1):
+            self.rect(x + (sx * 40 - 15) * s, y - 68 * s, x + (sx * 40 + 15) * s, y - 8 * s, fur, r=10 * s)
+            self.rect(x + (sx * 40 - 17) * s, y - 20 * s, x + (sx * 40 + 17) * s, y, hoof, r=6 * s)
+        self.ell(x, y - 100 * s, 82 * s, 72 * s, fur)
+        self.ell(x + 44 * s, y - 118 * s, 26 * s, 22 * s, patch)
+        self.ell(x, y - 86 * s, 46 * s, 50 * s, belly)
+        hy = y - 205 * s
+        for sx in (-1, 1):  # horns, then floppy ears
+            curve = [(14, -54), (20, -92), (40, -118), (68, -128), (98, -116), (112, -92), (90, -98), (70, -102),
+                     (54, -90), (48, -72), (46, -50)]
+            self.poly([(x + sx * a * s, hy + b * s) for a, b in curve], horn)
+            for (a0, b0), (a1, b1) in (((20, -84), (48, -74)), ((34, -108), (56, -90)), ((62, -124), (70, -102))):
+                self.d.line([px(x + sx * a0 * s), px(hy + b0 * s), px(x + sx * a1 * s), px(hy + b1 * s)],
+                            fill=(122, 96, 72), width=max(1, int(px(4 * s))))
+            self.poly([(x + sx * 52 * s, hy - 30 * s), (x + sx * 122 * s, hy - 12 * s), (x + sx * 134 * s, hy + 14 * s),
+                       (x + sx * 62 * s, hy + 8 * s)], patch)
+            self.poly([(x + sx * 66 * s, hy - 18 * s), (x + sx * 116 * s, hy - 4 * s), (x + sx * 120 * s, hy + 8 * s),
+                       (x + sx * 70 * s, hy - 1 * s)], (250, 188, 180))
+        self.ell(x, hy, 72 * s, 66 * s, fur)
+        self.poly([(x - 18 * s, hy + 54 * s), (x + 18 * s, hy + 54 * s), (x, hy + 96 * s)], shade(fur, 0.86))
+        self.ell(x, hy + 28 * s, 44 * s, 34 * s, belly)
+        self.face(x, hy - 8 * s, s * 0.95, mood, eye_dx=31, nose=(206, 120, 130))
+
+    def _monkey(self, x, y, s, fur, belly, mood):
+        tan = shade((242, 206, 164), 1.0 if self.sky != "night" else 0.84)
+        self.arc(x + 72 * s, y - 80 * s, 56 * s, 66 * s, 270, 150, fur, 17 * s)
+        self.arc(x + 108 * s, y - 138 * s, 22 * s, 22 * s, 100, 360, fur, 15 * s)
+        self.ell(x, y - 88 * s, 64 * s, 76 * s, fur)
+        self.ell(x, y - 76 * s, 38 * s, 52 * s, tan)
+        for sx in (-1, 1):
+            self.ell(x + sx * 36 * s, y - 14 * s, 32 * s, 17 * s, tan)
+            self.ell(x + sx * 62 * s, y - 96 * s, 18 * s, 46 * s, shade(fur, 0.9))
+            self.ell(x + sx * 64 * s, y - 54 * s, 18 * s, 16 * s, tan)
+        hy = y - 196 * s
+        for sx in (-1, 1):
+            self.ell(x + sx * 74 * s, hy - 4 * s, 30 * s, 32 * s, fur)
+            self.ell(x + sx * 76 * s, hy - 4 * s, 18 * s, 20 * s, tan)
+        self.ell(x, hy, 72 * s, 68 * s, fur)
+        for sx in (-1, 1):
+            self.ell(x + sx * 27 * s, hy - 8 * s, 34 * s, 36 * s, tan)
+        self.ell(x, hy + 22 * s, 55 * s, 38 * s, tan)
+        self.ell(x, hy - 62 * s, 12 * s, 20 * s, fur)  # tuft
+        self.face(x, hy - 6 * s, s * 0.92, mood, eye_dx=29, nose=(96, 60, 46))
+
+    def _sparrow(self, x, y, s, fur, belly, mood):
+        dk = shade(fur, 0.72)
+        self.poly([(x - 52 * s, y - 66 * s), (x - 116 * s, y - 96 * s), (x - 104 * s, y - 40 * s)], dk)
+        self.ell(x, y - 76 * s, 70 * s, 72 * s, fur)
+        self.ell(x, y - 58 * s, 46 * s, 48 * s, shade((250, 236, 214), 1.0 if self.sky != "night" else 0.85))
+        for sx in (-1, 1):
+            self.ell(x + sx * 60 * s, y - 68 * s, 24 * s, 40 * s, dk)
+            self.ell(x + sx * 24 * s, y - 6 * s, 15 * s, 8 * s, (224, 140, 60))
+        self.ell(x, y - 138 * s, 26 * s, 12 * s, dk)  # cap
+        hy = y - 100 * s
+        for sx in (-1, 1):
+            ex = x + sx * 26 * s
+            if mood == "sleepy":
+                self.arc(ex, hy - 6 * s, 13 * s, 11 * s, 20, 160, (50, 40, 50), 4 * s)
+            else:
+                rr = 13 if mood in ("surprised", "sad") else 11
+                self.ell(ex, hy - 6 * s, rr * s, rr * s, (40, 34, 46))
+                self.ell(ex + 3 * s, hy - 10 * s, 4 * s, 4 * s, (255, 255, 255))
+            self.ell(x + sx * 42 * s, hy + 14 * s, 11 * s, 8 * s, (255, 170, 160))
+        self.poly([(x - 15 * s, hy + 6 * s), (x + 15 * s, hy + 6 * s), (x, hy + 30 * s)], (240, 160, 50))
+
     # ---- output ----
     def save(self, path):
         self.img.convert("RGB").save(path, quality=95)
@@ -516,7 +771,11 @@ def build(spec, seed=1):
             sc.cloud(cx, cy, cs, (255, 255, 255) if sky != "night" else (90, 92, 150))
     if "autumn" in things:
         sc.autumn = True
-    if "sea" in things:
+    if "snow" in things:
+        sc.snow = True
+    if "hollow" in things:
+        sc.hollow()
+    elif "sea" in things:
         sc.sea()
     else:
         sc.hills()
@@ -548,10 +807,31 @@ def build(spec, seed=1):
         sc.leaves()
     if "pebbles" in things:
         sc.pebbles()
-    for kind, xf, mood, scale in spec.get("chars", []):
-        sc.character(kind, xf * VW, 812, scale, mood)
+    if "bigtree" in spec:
+        bt = spec["bigtree"]
+        sc.bigtree(bt.get("x", 0.7) * VW, bt.get("branch_y", 600))
+    if "stream" in things:
+        sc.stream()
+    for xf in spec.get("stones", []):
+        sc.stone(xf * VW)
+    if "wind" in things:
+        sc.wind()
+    for xf, y, scale in spec.get("bows", []):
+        sc.bow(xf * VW, y, scale)
+    k = spec.get("kite")
+    if k:
+        st = k.get("string")
+        sc.kite(k["x"] * VW, k["y"], k.get("s", 1.0), k.get("tail", "bows"), (st[0] * VW, st[1]) if st else None, k.get("tilt", 18))
+    for c in spec.get("chars", []):  # [kind, x_frac, mood, scale, optional ground y]
+        kind, xf, mood, scale = c[:4]
+        sc.character(kind, xf * VW, c[4] if len(c) > 4 else 812, scale, mood)
+    n = spec.get("nest")
+    if n:
+        sc.nest(n[0] * VW, n[1], n[2])
     if "fireflies" in things:
         sc.fireflies()
     if "rain" in things:
         sc.rain()
+    if "snowfall" in things:
+        sc.snowfall()
     return sc
