@@ -1,5 +1,4 @@
 # variant-slug | story slug | lang | format | raw video url      (built videos waiting for upload; oldest first; remove a line after a successful upload and log it in titles.txt)
-hattie-hedgehog-and-the-night-time-noises-short-hi | hattie-hedgehog-and-the-night-time-noises | hi | short | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261205-2255/videos/20261205/hattie-hedgehog-and-the-night-time-noises-short-hi.mp4
 hattie-hedgehog-and-the-night-time-noises-mr | hattie-hedgehog-and-the-night-time-noises | mr | long | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261205-2255/videos/20261205/hattie-hedgehog-and-the-night-time-noises-mr.mp4
 hattie-hedgehog-and-the-night-time-noises-short-mr | hattie-hedgehog-and-the-night-time-noises | mr | short | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261205-2255/videos/20261205/hattie-hedgehog-and-the-night-time-noises-short-mr.mp4
 the-mystery-of-the-painted-pebbles | the-mystery-of-the-painted-pebbles | en | long | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261205-2255/videos/20261205/the-mystery-of-the-painted-pebbles.mp4

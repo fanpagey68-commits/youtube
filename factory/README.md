@@ -74,6 +74,7 @@ On 2026-12-15 (Tuesday, 07:43 Asia/Calcutta): one upload worked (hattie-hedgehog
 On 2026-12-16 (Wednesday, 07:43 Asia/Calcutta): one upload worked (hattie-hedgehog-and-the-night-time-noises-hi, id 9Fl2KhsHVLA), the second (hattie-hedgehog-and-the-night-time-noises-short-hi) was refused with "1 upload a day"; no retry, 9 queued, plan still Trial. The queue was below 10, so two stories were produced
 (ruru-squirrel-and-the-first-snow, gopi-the-goat-and-the-runaway-kite; 12 videos on branch stage-20261216-0830), leaving 21 queued. Section 1 worked without `add_repo` (packages and both Kokoro files). Rendering 12 videos took about 40 minutes.
 Expected: one upload a day, so the queue is next below 10 around 2026-12-28.
+On 2026-12-17 (Thursday, 07:43 Asia/Calcutta): one upload worked (hattie-hedgehog-and-the-night-time-noises-short-hi, id ws9uMb_IT6o), the second (hattie-hedgehog-and-the-night-time-noises-mr) was refused with "1 upload a day"; no retry, 20 queued, plan still Trial. Nothing was rendered (queue >= 10), so packages and Kokoro models were not installed.
 
 ## Daily plan (one scheduled task, 07:43 Asia/Calcutta; the owner asked for mornings around 8 AM on 2026-12-05)
 
