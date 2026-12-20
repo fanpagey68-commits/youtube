@@ -236,3 +236,4 @@ Do not retry policy denials. If something fails, fix it, or report it, and carry
 * YouTube may treat very repetitive, mass-produced videos as low-value; keep stories, characters and art varied.
 * Marathi uses a Hindi-trained voice, so pronunciation is good but not perfect; the owner should listen to a few.
 * Sessions are not persistent: models, packages, `/home/claude/out` vanish between runs. Only the repo survives.
+On 2026-12-20 (Sunday, 07:43 Asia/Calcutta): one upload worked (the-mystery-of-the-painted-pebbles, en long, id My4nHb-G4wk), the second (the-mystery-of-the-painted-pebbles-short) was refused with "1 upload a day"; no retry, 17 queued, plan still Trial. Nothing was rendered (queue >= 10), so packages and Kokoro models were not installed; `/home/claude/youtube` was already cloned at session start (detached HEAD, `git checkout main` works) and `add_repo` was again not available. Queue is next below 10 around 2026-12-28.
