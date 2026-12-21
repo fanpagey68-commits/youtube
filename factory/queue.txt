@@ -1,5 +1,4 @@
 # variant-slug | story slug | lang | format | raw video url      (built videos waiting for upload; oldest first; remove a line after a successful upload and log it in titles.txt)
-the-mystery-of-the-painted-pebbles-short | the-mystery-of-the-painted-pebbles | en | short | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261205-2255/videos/20261205/the-mystery-of-the-painted-pebbles-short.mp4
 the-mystery-of-the-painted-pebbles-hi | the-mystery-of-the-painted-pebbles | hi | long | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261205-2255/videos/20261205/the-mystery-of-the-painted-pebbles-hi.mp4
 the-mystery-of-the-painted-pebbles-short-hi | the-mystery-of-the-painted-pebbles | hi | short | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261205-2255/videos/20261205/the-mystery-of-the-painted-pebbles-short-hi.mp4
 the-mystery-of-the-painted-pebbles-mr | the-mystery-of-the-painted-pebbles | mr | long | https://raw.githubusercontent.com/fanpagey68-commits/youtube/stage-20261205-2255/videos/20261205/the-mystery-of-the-painted-pebbles-mr.mp4
