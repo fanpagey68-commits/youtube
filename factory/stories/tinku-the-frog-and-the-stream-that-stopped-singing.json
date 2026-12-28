@@ -1,0 +1,405 @@
+{
+ "title": "Tinku the Frog and the Stream That Stopped Singing",
+ "slug": "tinku-the-frog-and-the-stream-that-stopped-singing",
+ "yt_title": "Tinku the Frog and the Stream That Stopped Singing | Adventure Story for Kids",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "end_line": "Happy adventures, little explorers!",
+ "card_sub": "An adventure story",
+ "description": "An adventure story for kids. One morning the little stream that fills Lily Pond goes silent. Tinku the frog, Chimmi the sparrow and Bholu the bear cub climb the hill to find out why, and learn that a big problem gets smaller when friends work together.\n\nAn original story with illustrations, captions and soft music. Narrated with a computer-generated voice.",
+ "tags": [
+  "adventure story for kids",
+  "friendship story",
+  "teamwork story",
+  "kids story",
+  "story time",
+  "stories for kids",
+  "moral story",
+  "frog story",
+  "cartoon story"
+ ],
+ "scenes": [
+  {
+   "art": {
+    "sky": "dawn",
+    "set": [
+     "pond",
+     "flowers",
+     "trees"
+    ],
+    "chars": [
+     [
+      "frog",
+      0.42,
+      "sad",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "Tinku the frog lived beside Lily Pond, and every morning the same happy sound woke him up.",
+    "It was the gurgle of the little stream that ran down the hill and filled the pond.",
+    "But this morning there was no gurgle at all. The whole valley was strangely quiet.",
+    "Tinku hopped to the edge of the pond. The water was low, and the lily pads sat in the mud.",
+    "\"The stream has stopped singing,\" he said. \"Something is wrong, and somebody must find out what.\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "trees",
+     "flowers",
+     "pebbles"
+    ],
+    "chars": [
+     [
+      "frog",
+      0.33,
+      "surprised",
+      1.0
+     ],
+     [
+      "sparrow",
+      0.6,
+      "happy",
+      0.85,
+      606
+     ]
+    ]
+   },
+   "text": [
+    "Just then, Chimmi the sparrow fluttered down from a branch above.",
+    "\"I will fly up the hill and look,\" she chirped. \"Wait here, Tinku!\"",
+    "Up she zoomed, and soon she was back, out of breath.",
+    "\"The stream is blocked, high up in the pine wood,\" she said. \"I could not see why.\"",
+    "Tinku gulped. His legs were short, and the hill was very tall.",
+    "But he squared his shoulders. \"Then we must go and see for ourselves,\" he said."
+   ]
+  },
+  {
+   "art": {
+    "sky": "dusk",
+    "set": [
+     "pines",
+     "path",
+     "mushrooms"
+    ],
+    "chars": [
+     [
+      "frog",
+      0.25,
+      "happy",
+      0.95
+     ],
+     [
+      "sparrow",
+      0.47,
+      "happy",
+      0.8,
+      606
+     ],
+     [
+      "bear",
+      0.74,
+      "surprised",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "At the edge of the pine wood, they met Bholu the bear cub, sitting on a log with a long face.",
+    "\"My berry bushes are dying of thirst,\" he sighed. \"Where has all the water gone?\"",
+    "\"We are going to find out,\" said Tinku. \"Come with us!\"",
+    "So up they went through the dark pine wood, with Chimmi flying ahead to show the way.",
+    "Bholu pushed the fallen branches aside, and Tinku hopped over every puddle, boing, boing, boing.",
+    "At last, high up the hill, they heard a tiny sound. Drip, drip, drip."
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "pines",
+     "stream",
+     "leaves",
+     "autumn"
+    ],
+    "dam": {
+     "x": 0.76,
+     "s": 1.0
+    },
+    "chars": [
+     [
+      "frog",
+      0.18,
+      "surprised",
+      0.95
+     ],
+     [
+      "sparrow",
+      0.33,
+      "surprised",
+      0.8,
+      606
+     ],
+     [
+      "bear",
+      0.46,
+      "surprised",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "There it was! Right across the stream lay a great heap of fallen leaves, twigs and stones, packed tight.",
+    "Behind the heap, the water lay deep and still. In front of it, only a few sad drops dripped through.",
+    "\"A leaf dam!\" cried Chimmi. \"The autumn wind must have been heaping it up, night after night.\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "pines",
+     "stream",
+     "leaves",
+     "autumn"
+    ],
+    "dam": {
+     "x": 0.76,
+     "s": 1.0
+    },
+    "chars": [
+     [
+      "frog",
+      0.17,
+      "sad",
+      0.95
+     ],
+     [
+      "sparrow",
+      0.33,
+      "sad",
+      0.8,
+      606
+     ],
+     [
+      "bear",
+      0.47,
+      "sad",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "Bholu leaned on the heap with all his might. It did not move one little bit.",
+    "Chimmi pecked at the twigs, but there were far too many of them.",
+    "Then Tinku took a deep breath and dived into the cold water to look underneath.",
+    "\"Wait!\" he called, bobbing up. \"There is one long, crooked branch at the very bottom.\"",
+    "\"It is holding the whole heap in place, like a key in a lock!\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "pines",
+     "stream",
+     "leaves",
+     "autumn"
+    ],
+    "dam": {
+     "x": 0.8,
+     "s": 0.5
+    },
+    "chars": [
+     [
+      "frog",
+      0.17,
+      "happy",
+      0.95
+     ],
+     [
+      "sparrow",
+      0.33,
+      "happy",
+      0.8,
+      606
+     ],
+     [
+      "bear",
+      0.47,
+      "surprised",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "So they made a plan. Tinku showed them where to grab. Chimmi tugged the thin end, and Bholu wrapped his big paws around the thick end.",
+    "\"One, two, three, PULL!\"",
+    "The branch slid out with a squelch. For a moment, nothing happened.",
+    "Then the heap trembled, and groaned, and burst apart. WHOOOOSH!",
+    "The water came tumbling down the hill, laughing, and carried the leaves away like little boats."
+   ]
+  },
+  {
+   "art": {
+    "sky": "dusk",
+    "set": [
+     "pond",
+     "flowers",
+     "trees"
+    ],
+    "chars": [
+     [
+      "frog",
+      0.25,
+      "happy",
+      0.95
+     ],
+     [
+      "sparrow",
+      0.45,
+      "happy",
+      0.8,
+      606
+     ],
+     [
+      "bear",
+      0.68,
+      "happy",
+      1.0
+     ]
+    ]
+   },
+   "text": [
+    "Down the hill they went, following the happy water all the way home.",
+    "Lily Pond filled up, and the lily pads floated again. Bholu's berry bushes drank and drank.",
+    "That evening, Tinku sat by the pond and listened to the stream singing its song once more.",
+    "He had always thought he was too small to fix a big problem.",
+    "But Chimmi had found it, Bholu had pulled it, and Tinku had worked out how.",
+    "A big problem, he decided, is not so big when every friend brings what they are best at."
+   ]
+  }
+ ],
+ "short": {
+  "title": "Tinku and the Silent Stream",
+  "yt_title": "Tinku the Frog and the Stream That Stopped Singing | Adventure Story #Shorts",
+  "end_line": "Happy adventures!",
+  "card_sub": "An adventure story",
+  "end_title": "The End",
+  "description": "A very short adventure: why has the stream gone silent? Tinku the frog and his friends climb the hill to find out. #Shorts\n\nAn original story with illustrations and soft music. Narrated with a computer-generated voice.",
+  "tags": [
+   "shorts",
+   "adventure story",
+   "kids story",
+   "story time",
+   "stories for kids",
+   "friendship story",
+   "moral story"
+  ],
+  "art": [
+   {
+    "sky": "dawn",
+    "set": [
+     "pond",
+     "flowers",
+     "trees"
+    ],
+    "chars": [
+     [
+      "frog",
+      0.5,
+      "sad",
+      1.1
+     ]
+    ]
+   },
+   {
+    "sky": "day",
+    "set": [
+     "trees",
+     "flowers",
+     "pebbles"
+    ],
+    "chars": [
+     [
+      "frog",
+      0.435,
+      "surprised",
+      0.8
+     ],
+     [
+      "sparrow",
+      0.565,
+      "happy",
+      0.7,
+      606
+     ]
+    ]
+   },
+   {
+    "sky": "day",
+    "set": [
+     "pines",
+     "stream",
+     "leaves",
+     "autumn"
+    ],
+    "dam": {
+     "x": 0.5,
+     "s": 1.0
+    },
+    "chars": [
+     [
+      "frog",
+      0.435,
+      "surprised",
+      0.8
+     ],
+     [
+      "bear",
+      0.565,
+      "surprised",
+      0.8
+     ]
+    ]
+   },
+   {
+    "sky": "day",
+    "set": [
+     "pond",
+     "flowers",
+     "trees"
+    ],
+    "chars": [
+     [
+      "frog",
+      0.5,
+      "happy",
+      1.1
+     ]
+    ]
+   }
+  ],
+  "texts": [
+   [
+    "One morning, Tinku the frog woke up to a strange silence.",
+    "The stream had stopped singing!"
+   ],
+   [
+    "Chimmi the sparrow flew up the hill and saw the stream was blocked.",
+    "Tinku set off to find out why."
+   ],
+   [
+    "Bholu the bear cub came too. A heap of leaves was blocking the stream!",
+    "Tinku found the one branch holding it all in place."
+   ],
+   [
+    "Pull! Whoosh! The water came rushing home.",
+    "Together, the friends had saved the stream."
+   ]
+  ]
+ }
+}

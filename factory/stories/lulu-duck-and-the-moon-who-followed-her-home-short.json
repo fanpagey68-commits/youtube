@@ -1,0 +1,140 @@
+{
+ "title": "Lulu and the Moon",
+ "slug": "lulu-duck-and-the-moon-who-followed-her-home-short",
+ "yt_title": "Lulu Duck and the Moon Who Followed Her Home | Bedtime Story #Shorts",
+ "lang": "en",
+ "format": "short",
+ "voice": "af_heart",
+ "speed": 0.95,
+ "end_line": "Sweet dreams, little one.",
+ "card_sub": "A bedtime story",
+ "end_title": "The End",
+ "description": "A very short bedtime story: why is the moon following little Lulu the duckling home? #Shorts\n\nAn original story with illustrations and soft music. Narrated with a computer-generated voice.",
+ "tags": [
+  "shorts",
+  "bedtime story",
+  "sleepy story",
+  "moon story",
+  "kids story",
+  "story time",
+  "stories for kids",
+  "goodnight story"
+ ],
+ "scenes": [
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "pond",
+     "flowers"
+    ],
+    "moon": [
+     880,
+     360
+    ],
+    "chars": [
+     [
+      "duck",
+      0.5,
+      "happy",
+      1.1
+     ]
+    ],
+    "focus": 0.5
+   },
+   "text": [
+    "Little Lulu the duckling saw the moon rise.",
+    "\"Come and swim with us!\" she said."
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "trees",
+     "path",
+     "flowers"
+    ],
+    "moon": [
+     900,
+     360
+    ],
+    "chars": [
+     [
+      "duck",
+      0.435,
+      "surprised",
+      0.65
+     ],
+     [
+      "duck",
+      0.565,
+      "happy",
+      0.85
+     ]
+    ]
+   },
+   "text": [
+    "But on the way home, the moon followed them.",
+    "\"Mama, the moon is following us!\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "house",
+     "flowers"
+    ],
+    "moon": [
+     740,
+     360
+    ],
+    "chars": [
+     [
+      "duck",
+      0.435,
+      "sad",
+      0.65
+     ],
+     [
+      "duck",
+      0.565,
+      "happy",
+      0.85
+     ]
+    ]
+   },
+   "text": [
+    "\"Maybe it is lost,\" said Lulu.",
+    "Mama smiled. \"It is keeping you safe.\""
+   ]
+  },
+  {
+   "art": {
+    "sky": "night",
+    "set": [
+     "house",
+     "flowers"
+    ],
+    "moon": [
+     820,
+     360
+    ],
+    "chars": [
+     [
+      "duck",
+      0.5,
+      "sleepy",
+      1.1
+     ]
+    ],
+    "focus": 0.5
+   },
+   "text": [
+    "\"Goodnight, Moon,\" whispered Lulu.",
+    "The moon shone a little brighter, and she fell asleep."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "title": "Tinku and the Silent Stream",
+ "slug": "tinku-the-frog-and-the-stream-that-stopped-singing-short",
+ "yt_title": "Tinku the Frog and the Stream That Stopped Singing | Adventure Story #Shorts",
+ "lang": "en",
+ "format": "short",
+ "voice": "af_heart",
+ "speed": 0.95,
+ "end_line": "Happy adventures!",
+ "card_sub": "An adventure story",
+ "end_title": "The End",
+ "description": "A very short adventure: why has the stream gone silent? Tinku the frog and his friends climb the hill to find out. #Shorts\n\nAn original story with illustrations and soft music. Narrated with a computer-generated voice.",
+ "tags": [
+  "shorts",
+  "adventure story",
+  "kids story",
+  "story time",
+  "stories for kids",
+  "friendship story",
+  "moral story"
+ ],
+ "scenes": [
+  {
+   "art": {
+    "sky": "dawn",
+    "set": [
+     "pond",
+     "flowers",
+     "trees"
+    ],
+    "chars": [
+     [
+      "frog",
+      0.5,
+      "sad",
+      1.1
+     ]
+    ]
+   },
+   "text": [
+    "One morning, Tinku the frog woke up to a strange silence.",
+    "The stream had stopped singing!"
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "trees",
+     "flowers",
+     "pebbles"
+    ],
+    "chars": [
+     [
+      "frog",
+      0.435,
+      "surprised",
+      0.8
+     ],
+     [
+      "sparrow",
+      0.565,
+      "happy",
+      0.7,
+      606
+     ]
+    ]
+   },
+   "text": [
+    "Chimmi the sparrow flew up the hill and saw the stream was blocked.",
+    "Tinku set off to find out why."
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "pines",
+     "stream",
+     "leaves",
+     "autumn"
+    ],
+    "dam": {
+     "x": 0.5,
+     "s": 1.0
+    },
+    "chars": [
+     [
+      "frog",
+      0.435,
+      "surprised",
+      0.8
+     ],
+     [
+      "bear",
+      0.565,
+      "surprised",
+      0.8
+     ]
+    ]
+   },
+   "text": [
+    "Bholu the bear cub came too. A heap of leaves was blocking the stream!",
+    "Tinku found the one branch holding it all in place."
+   ]
+  },
+  {
+   "art": {
+    "sky": "day",
+    "set": [
+     "pond",
+     "flowers",
+     "trees"
+    ],
+    "chars": [
+     [
+      "frog",
+      0.5,
+      "happy",
+      1.1
+     ]
+    ]
+   },
+   "text": [
+    "Pull! Whoosh! The water came rushing home.",
+    "Together, the friends had saved the stream."
+   ]
+  }
+ ]
+}

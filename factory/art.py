@@ -592,6 +592,27 @@ class Scene:
             self.ell(x + dx, branch_y - 4, 36, 18, leaf)
             self.ell(x + dx + 16, branch_y + 34, 30, 15, shade(leaf, 1.14))
 
+    def dam(self, x, y=850, s=1.0):
+        """Heap of fallen leaves, twigs and stones packed across the stream (added 2026-12-28)."""
+        rnd = random.Random(11)
+        cols = [(222, 126, 52), (236, 170, 60), (190, 84, 48), (160, 104, 52)]
+        for dx in (-190, -95, 0, 95, 190):
+            self.ell(x + dx * s, y - 12 * s, 78 * s, 34 * s, (112, 116, 128))
+            self.ell(x + dx * s, y - 20 * s, 66 * s, 24 * s, (156, 160, 172))
+        pts = [(x - 270 * s, y), (x - 210 * s, y - 90 * s), (x - 120 * s, y - 170 * s), (x, y - 205 * s),
+               (x + 120 * s, y - 170 * s), (x + 210 * s, y - 90 * s), (x + 270 * s, y)]
+        self.poly(pts, (170, 108, 54))
+        for _ in range(int(170 * s) + 40):
+            lx = rnd.uniform(-245, 245)
+            h = max(14, 195 * (1 - (abs(lx) / 270) ** 1.7))
+            ly = y - rnd.uniform(6, h)
+            self.ell(x + lx * s, y - (y - ly) * s, 20 * s, 9 * s, rnd.choice(cols))
+        for _ in range(16):
+            bx, by = x + rnd.uniform(-230, 230) * s, y - rnd.uniform(40, 150) * s
+            ang, ln = rnd.uniform(-1.3, 1.3), rnd.uniform(55, 110) * s
+            ex, ey = bx + math.sin(ang) * ln, by - abs(math.cos(ang)) * ln * 0.8
+            self.d.line([(px(bx), px(by)), (px(ex), px(ey))], fill=(98, 68, 42), width=max(2, int(px(5 * s))))
+
     def bow(self, x, y, s=1.0):
         col, dk = (255, 210, 44), (214, 160, 20)
         for sx in (-1, 1):
@@ -814,6 +835,9 @@ def build(spec, seed=1):
         sc.stream()
     for xf in spec.get("stones", []):
         sc.stone(xf * VW)
+    dm = spec.get("dam")
+    if dm:
+        sc.dam(dm["x"] * VW, dm.get("y", 850), dm.get("s", 1.0))
     if "wind" in things:
         sc.wind()
     for xf, y, scale in spec.get("bows", []):
